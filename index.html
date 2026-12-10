@@ -605,6 +605,73 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
 .ai-row td{color:var(--ai)}
 .save-hint{font-size:11px;color:var(--green);margin-left:8px}
 
+/* IVR Caller Flow (Overview) */
+#page-overview .ivr-sub{color:var(--muted);font-size:13px;margin:0 0 14px}
+#page-overview .loc-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+#page-overview .loc-tab{background:transparent;border:1px solid var(--border);color:var(--muted);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:13px}
+#page-overview .loc-tab.active{background:var(--surface2);color:var(--text);border-color:#3a4d6e}
+#page-overview .ivr-section{margin:0 0 22px}
+#page-overview .ivr-section h2{margin:0 0 10px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+#page-overview .ivr-legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 14px;font-size:12px;color:var(--muted)}
+#page-overview .ivr-legend span{display:inline-flex;align-items:center;gap:6px}
+#page-overview .ivr-dot{width:9px;height:9px;border-radius:3px;display:inline-block}
+#page-overview .vflow{display:flex;flex-direction:column;align-items:center}
+#page-overview .vf-root{background:linear-gradient(135deg,#1d4ed8,#2563eb);border:1px solid #60a5fa;border-radius:14px;padding:12px 26px;text-align:center;min-width:260px}
+#page-overview .vf-root .big{font-size:26px;font-weight:800}
+#page-overview .vf-root .lbl{font-size:12px;font-weight:600;color:#dbeafe;margin-top:2px}
+#page-overview .vf-stem{width:2px;height:20px;background:#475569}
+#page-overview .vf-bar-wrap{width:100%;position:relative;padding-top:16px}
+#page-overview .vf-bar-wrap::before{content:'';position:absolute;top:0;left:12.5%;right:12.5%;height:2px;background:#475569}
+#page-overview .vf-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;width:100%}
+@media(max-width:1020px){#page-overview .vf-cols{grid-template-columns:1fr 1fr}#page-overview .vf-bar-wrap::before{display:none}}
+#page-overview .vf-col{display:flex;flex-direction:column;position:relative}
+#page-overview .vf-col::before{content:'';position:absolute;top:-16px;left:50%;width:2px;height:16px;background:#475569}
+@media(max-width:1020px){#page-overview .vf-col::before{display:none}}
+#page-overview .vf-node{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;border-top:4px solid #3d8ef8;text-align:center}
+#page-overview .vf-node.c-ok{border-top-color:#34d399}#page-overview .vf-node.c-ai{border-top-color:#c4b5fd}#page-overview .vf-node.c-muted{border-top-color:#94a3b8}#page-overview .vf-node.c-bad{border-top-color:#f87171}#page-overview .vf-node.c-org{border-top-color:#fb923c}
+#page-overview .vf-node .pct{font-size:32px;font-weight:800;letter-spacing:-.03em;line-height:1}
+#page-overview .vf-node .title{font-size:13px;font-weight:700;margin-top:6px}
+#page-overview .vf-node .n{font-size:12px;color:var(--muted);margin-top:3px}
+#page-overview .vf-down{width:2px;height:14px;background:#475569;margin:0 auto}
+#page-overview .vf-arrow{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #64748b;margin:0 auto 6px}
+#page-overview .vf-rows{display:flex;flex-direction:column;gap:6px}
+#page-overview .ivr-row{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:10px 12px}
+#page-overview .ivr-row .lab{font-size:12.5px;font-weight:650;display:flex;align-items:center;gap:7px}
+#page-overview .ivr-row .val{font-size:15px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+#page-overview .ivr-row .val small{font-size:11px;font-weight:600;color:var(--muted);margin-left:4px}
+#page-overview .ivr-tag{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+#page-overview .t-ok{color:#34d399}#page-overview .t-ai{color:#c4b5fd}#page-overview .t-bad{color:#f87171}
+#page-overview .bg-ok{background:#34d399}#page-overview .bg-ai{background:#c4b5fd}#page-overview .bg-bad{background:#f87171}#page-overview .bg-org{background:#fb923c}#page-overview .bg-warn{background:#fbbf24}#page-overview .bg-muted{background:#94a3b8}
+#page-overview .ivr-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#page-overview .ivr-kpi{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;text-align:center}
+#page-overview .ivr-kpi .v{font-size:30px;font-weight:800}
+#page-overview .ivr-kpi .l{font-size:13px;color:var(--muted);margin-top:6px}
+#page-overview .ivr-kpi .l b{color:var(--text)}
+#page-overview .bl-sub{margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
+#page-overview .bl-sub h3{margin:0 0 10px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#page-overview details.ivr-box{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 16px}
+#page-overview details.ivr-box summary{cursor:pointer;font-weight:700;font-size:13px}
+#page-overview .ivr-vs-table{width:100%;border-collapse:separate;border-spacing:0;font-size:12px;margin-top:8px}
+#page-overview .ivr-vs-table th,#page-overview .ivr-vs-table td{padding:9px 10px;border-bottom:1px solid var(--border);text-align:center;white-space:nowrap;color:var(--text)}
+#page-overview .ivr-vs-table th:first-child,#page-overview .ivr-vs-table td:first-child{text-align:left}
+#page-overview .ivr-vs-range{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+#page-overview .ivr-vs-range button{background:transparent;border:1px solid var(--border);color:var(--muted);border-radius:8px;padding:6px 12px;cursor:pointer;font-size:12px}
+#page-overview .ivr-vs-range button.active{background:var(--surface2);color:var(--text);border-color:#3a4d6e;font-weight:700}
+#page-overview .ivr-vs-table thead th{font-size:10px;letter-spacing:.04em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+#page-overview .ivr-vs-table tr.total-row td{font-weight:800}
+#page-overview .ivr-vs-table .col-y26{background:rgba(52,211,153,.10)}
+#page-overview .ivr-vs-table thead th.col-y26{background:rgba(52,211,153,.18);color:#6ee7b7}
+#page-overview .ivr-vs-table .col-y25{background:rgba(148,163,184,.08)}
+#page-overview .ivr-vs-table thead th.col-y25{background:rgba(148,163,184,.14);color:#cbd5e1}
+#page-overview .ivr-vs-table .col-var{background:rgba(15,17,24,.35)}
+#page-overview .ivr-vs-table thead th.col-var{color:var(--muted)}
+#page-overview .ivr-vs-table .var-up{color:#34d399;font-weight:700}
+#page-overview .ivr-vs-table .var-down{color:#f87171;font-weight:700}
+#page-overview .ivr-vs-table .var-flat{color:var(--muted);font-weight:600}
+#page-overview .ivr-vs-table tr.total-row td.col-y26{background:rgba(52,211,153,.16)}
+#page-overview .ivr-vs-table tr.total-row td.col-y25{background:rgba(148,163,184,.14)}
+#page-overview .ivr-vs-table tr.total-row td.col-var{background:rgba(61,142,248,.10)}
+
 </style>
   <!--RDG_HOURS_API--><script>window.RDG_HOURS_API="https://rdg-hours-api.plum-rat.workers.dev";</script><!--/RDG_HOURS_API-->
 </head>
@@ -829,7 +896,7 @@ function updatePageTitle(tab, peoplePanel) {
   } else if (tab === 'settings') {
     titleEl.textContent = 'Settings';
   } else {
-    titleEl.textContent = 'Overview';
+    titleEl.textContent = 'Overview · IVR Caller Flow';
   }
   if (subEl) subEl.textContent = range;
 }
@@ -2305,42 +2372,17 @@ function buildOverviewAiImpactTableHtml() {
 
 function renderOverview() {
   const root = document.getElementById('page-overview');
-  const paint = () => {
-    root.innerHTML = `
+  if (!root) return;
+  root.innerHTML = `
   <div class="overview-toolbar no-print">
     <div></div>
     <button type="button" class="btn-export" id="overview-pdf-btn" onclick="exportOverviewPdf()">Export PDF</button>
   </div>
-
   <div id="overview-pdf-root">
-    <div class="section-head" style="margin-top:0;display:none" id="overview-pdf-title">RDG AI Impact · Overview · through W${D.cutoff}</div>
-
-    ${buildOverviewCallCenterSummaryHtml()}
-
-    <div class="chart-row cols-1" style="margin-bottom:16px">
-      <div class="chart-card">
-        <h3>Before AI vs After AI — phone bookings by location</h3>
-        <p class="report-blurb">This chart shows whether phone reservations held up after AI went live at each site. Amber bars are PY (2025 Phone/In-House) with a PY label + volume; 2026 is stacked green (In-House) + purple (AI). Before AI / After AI splits at each restaurant’s AI Live week — green/red labels are YoY vs the same weeks last year.</p>
-        <p>YTD W${ANALYSIS_START_WEEK}–W${D.cutoff}</p>
-        <div class="chart-wrap" style="height:380px"><canvas id="ov-ai-impact-by-loc"></canvas></div>
-        ${buildOverviewAiImpactTableHtml()}
-      </div>
-    </div>
-
-    ${buildOverviewUnifiedTableHtml()}
-    <div class="stat-note">vs PY shows prior-year numerical value + YoY · Transfer % = Hostie transferred ÷ Hostie AI calls · AI-only % of calls = (Hostie phoneCalls − transferred) ÷ total calls · Human Conv = Phone/In-House ÷ human calls · AI Conv = Phone/AI ÷ AI calls · Phone booked = In-House + AI.</div>
-  </div>
-  `;
-    requestAnimationFrame(() => paintOverviewAiImpactChart());
-  };
-
-  // Hours feed Calls/hour — refresh shared store then paint (or paint immediately if cached).
-  if (_hoursStoreCache?.hours) {
-    paint();
-  } else {
-    root.innerHTML = `<div class="loading">Loading overview…</div>`;
-  }
-  fetchSharedHoursStore(D.cutoff).finally(paint);
+    <div class="section-head" style="margin-top:0;display:none" id="overview-pdf-title">RDG AI Impact · IVR Caller Flow · W${D?.cutoff ?? 49}</div>
+    <div id="ivr-overview-mount"><div class="loading">Loading IVR caller flow…</div></div>
+  </div>`;
+  renderIvrCallerFlow();
 }
 
 /** Sum Staff Hours (week entries) across a week window. */
@@ -3113,8 +3155,173 @@ function collectOverviewScorecardRows() {
   return { rows, mtdFrom, periods };
 }
 
-/** Native PDF: page 1 = chart + Before/After table; page 2 = LW/MTD/YTD scorecard. */
+/** PDF: high-contrast light capture of Overview IVR (avoids white-on-white from CSS vars). */
 async function exportOverviewPdf() {
+  const btn = document.getElementById('overview-pdf-btn');
+  if (btn) { btn.disabled = true; btn.textContent = 'Preparing PDF…'; }
+
+  let host = null;
+  try {
+    const { JsPDF } = await ensurePdfLibs();
+    const html2canvas = await ensureHtml2Canvas();
+    const root = document.getElementById('overview-pdf-root');
+    if (!root) throw new Error('Overview PDF root missing');
+
+    // Off-screen light-theme clone so PDF is readable (dark UI vars don't survive canvas).
+    host = document.createElement('div');
+    host.id = 'ivr-pdf-host';
+    host.setAttribute('aria-hidden', 'true');
+    Object.assign(host.style, {
+      position: 'fixed', left: '-10000px', top: '0', width: '1280px',
+      background: '#ffffff', color: '#111827', zIndex: '-1', padding: '24px',
+      boxSizing: 'border-box',
+    });
+    const style = document.createElement('style');
+    style.textContent = `
+      #ivr-pdf-host, #ivr-pdf-host * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color: #111827 !important;
+        border-color: #d1d5db !important;
+      }
+      #ivr-pdf-host { font-family: Segoe UI, Helvetica, Arial, sans-serif; background:#fff !important; }
+      #ivr-pdf-host .section-head { display:block !important; font-size:18px; font-weight:800; color:#111827 !important; margin:0 0 12px; }
+      #ivr-pdf-host .ivr-sub { color:#4b5563 !important; font-size:12px; margin:0 0 14px; line-height:1.4; }
+      #ivr-pdf-host .ivr-section { margin:0 0 18px; }
+      #ivr-pdf-host .ivr-section h2 { color:#6b7280 !important; font-size:11px; letter-spacing:.06em; text-transform:uppercase; margin:0 0 10px; }
+      #ivr-pdf-host .ivr-legend { color:#4b5563 !important; font-size:11px; display:flex; flex-wrap:wrap; gap:8px 14px; margin:0 0 12px; }
+      #ivr-pdf-host .ivr-dot, #ivr-pdf-host .ivr-tag { display:inline-block; width:8px; height:8px; border-radius:2px; }
+      #ivr-pdf-host .bg-ok { background:#059669 !important; }
+      #ivr-pdf-host .bg-ai { background:#7c3aed !important; }
+      #ivr-pdf-host .bg-org { background:#ea580c !important; }
+      #ivr-pdf-host .bg-bad { background:#dc2626 !important; }
+      #ivr-pdf-host .bg-warn { background:#d97706 !important; }
+      #ivr-pdf-host .bg-muted { background:#6b7280 !important; }
+      #ivr-pdf-host .vflow { display:flex; flex-direction:column; align-items:center; }
+      #ivr-pdf-host .vf-root {
+        background:linear-gradient(135deg,#1d4ed8,#2563eb) !important; color:#fff !important;
+        border:1px solid #1e40af !important; border-radius:12px; padding:12px 22px; text-align:center; min-width:240px;
+      }
+      #ivr-pdf-host .vf-root .big, #ivr-pdf-host .vf-root .lbl { color:#fff !important; }
+      #ivr-pdf-host .vf-root .big { font-size:24px; font-weight:800; }
+      #ivr-pdf-host .vf-root .lbl { font-size:12px; margin-top:2px; }
+      #ivr-pdf-host .vf-stem, #ivr-pdf-host .vf-down { width:2px; background:#9ca3af !important; margin:0 auto; }
+      #ivr-pdf-host .vf-stem { height:16px; }
+      #ivr-pdf-host .vf-down { height:12px; }
+      #ivr-pdf-host .vf-arrow { width:0; height:0; border-left:5px solid transparent; border-right:5px solid transparent; border-top:6px solid #9ca3af; margin:0 auto 6px; }
+      #ivr-pdf-host .vf-bar-wrap { width:100%; position:relative; padding-top:14px; }
+      #ivr-pdf-host .vf-bar-wrap::before { content:''; position:absolute; top:0; left:12.5%; right:12.5%; height:2px; background:#9ca3af !important; }
+      #ivr-pdf-host .vf-cols { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; width:100%; }
+      #ivr-pdf-host .vf-col { display:flex; flex-direction:column; position:relative; }
+      #ivr-pdf-host .vf-col::before { content:''; position:absolute; top:-14px; left:50%; width:2px; height:14px; background:#9ca3af !important; }
+      #ivr-pdf-host .vf-node {
+        background:#f9fafb !important; border:1px solid #d1d5db !important; border-radius:10px; padding:12px; text-align:center; border-top:4px solid #2563eb !important;
+      }
+      #ivr-pdf-host .vf-node.c-ok { border-top-color:#059669 !important; }
+      #ivr-pdf-host .vf-node.c-ai { border-top-color:#7c3aed !important; }
+      #ivr-pdf-host .vf-node.c-muted { border-top-color:#6b7280 !important; }
+      #ivr-pdf-host .vf-node.c-bad { border-top-color:#dc2626 !important; }
+      #ivr-pdf-host .vf-node.c-org { border-top-color:#ea580c !important; }
+      #ivr-pdf-host .vf-node .pct { font-size:28px; font-weight:800; color:#111827 !important; }
+      #ivr-pdf-host .vf-node .title { font-size:12px; font-weight:700; margin-top:4px; color:#111827 !important; }
+      #ivr-pdf-host .vf-node .n { font-size:11px; color:#6b7280 !important; margin-top:2px; }
+      #ivr-pdf-host .t-ok { color:#059669 !important; }
+      #ivr-pdf-host .t-ai { color:#7c3aed !important; }
+      #ivr-pdf-host .t-bad { color:#dc2626 !important; }
+      #ivr-pdf-host .vf-rows, #ivr-pdf-host .ivr-kpis { display:flex; flex-direction:column; gap:6px; }
+      #ivr-pdf-host .ivr-kpis { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+      #ivr-pdf-host .ivr-row, #ivr-pdf-host .ivr-kpi {
+        background:#f9fafb !important; border:1px solid #e5e7eb !important; border-radius:8px; padding:10px 12px;
+      }
+      #ivr-pdf-host .ivr-row { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+      #ivr-pdf-host .ivr-row .lab { font-size:12px; font-weight:650; display:flex; align-items:center; gap:6px; color:#111827 !important; }
+      #ivr-pdf-host .ivr-row .val { font-size:14px; font-weight:800; color:#111827 !important; }
+      #ivr-pdf-host .ivr-row .val small { color:#6b7280 !important; font-size:11px; margin-left:4px; }
+      #ivr-pdf-host .ivr-kpi { text-align:center; }
+      #ivr-pdf-host .ivr-kpi .v { font-size:26px; font-weight:800; }
+      #ivr-pdf-host .ivr-kpi .l { font-size:12px; color:#6b7280 !important; margin-top:4px; }
+      #ivr-pdf-host .ivr-kpi .l b { color:#111827 !important; }
+      #ivr-pdf-host .bl-sub { margin-top:14px; padding-top:12px; border-top:1px solid #e5e7eb !important; }
+      #ivr-pdf-host .bl-sub h3 { color:#6b7280 !important; font-size:11px; letter-spacing:.06em; text-transform:uppercase; margin:0 0 8px; }
+      #ivr-pdf-host details.ivr-box { background:#f9fafb !important; border:1px solid #e5e7eb !important; border-radius:10px; padding:12px 14px; }
+      #ivr-pdf-host details.ivr-box summary { font-weight:700; font-size:13px; color:#111827 !important; }
+      #ivr-pdf-host .no-print { display:none !important; }
+      #ivr-pdf-host .table-card { background:#fff !important; border:1px solid #e5e7eb !important; border-radius:10px; overflow:hidden; }
+      #ivr-pdf-host .ivr-vs-table { width:100%; border-collapse:collapse; font-size:11px; }
+      #ivr-pdf-host .ivr-vs-table th, #ivr-pdf-host .ivr-vs-table td {
+        padding:7px 8px; border-bottom:1px solid #e5e7eb !important; text-align:center; color:#111827 !important;
+      }
+      #ivr-pdf-host .ivr-vs-table th:first-child, #ivr-pdf-host .ivr-vs-table td:first-child { text-align:left; }
+      #ivr-pdf-host .ivr-vs-range { display:none !important; }
+      #ivr-pdf-host .ivr-vs-table thead th { font-size:9px; text-transform:uppercase; letter-spacing:.04em; color:#4b5563 !important; }
+      #ivr-pdf-host .ivr-vs-table .col-y26 { background:#ecfdf5 !important; }
+      #ivr-pdf-host .ivr-vs-table .col-y25 { background:#f3f4f6 !important; }
+      #ivr-pdf-host .ivr-vs-table .col-var { background:#fff !important; }
+      #ivr-pdf-host .ivr-vs-table .var-up { color:#059669 !important; font-weight:700; }
+      #ivr-pdf-host .ivr-vs-table .var-down { color:#dc2626 !important; font-weight:700; }
+      #ivr-pdf-host .ivr-vs-table .var-flat { color:#6b7280 !important; }
+      #ivr-pdf-host .ivr-vs-table tr.total-row td { font-weight:800; background:#eff6ff !important; }
+      #ivr-pdf-host .ivr-vs-table tr.total-row td.col-y26 { background:#d1fae5 !important; }
+      #ivr-pdf-host .ivr-vs-table tr.total-row td.col-y25 { background:#e5e7eb !important; }
+      #ivr-pdf-host .muted { color:#6b7280 !important; }
+    `;
+    host.appendChild(style);
+
+    const clone = root.cloneNode(true);
+    const titleEl = clone.querySelector('#overview-pdf-title');
+    if (titleEl) titleEl.style.display = 'block';
+    clone.querySelectorAll('.no-print, .loc-tabs').forEach(n => n.remove());
+    // Keep Details open in PDF
+    clone.querySelectorAll('details').forEach(d => d.setAttribute('open', ''));
+    host.appendChild(clone);
+    document.body.appendChild(host);
+
+    // Allow layout
+    await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+
+    const canvas = await html2canvas(host, {
+      scale: 2,
+      backgroundColor: '#ffffff',
+      useCORS: true,
+      logging: false,
+      windowWidth: 1280,
+    });
+
+    const pdf = new JsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4', compress: true });
+    const pageW = pdf.internal.pageSize.getWidth();
+    const pageH = pdf.internal.pageSize.getHeight();
+    const margin = 8;
+    const contentW = pageW - margin * 2;
+    const contentH = pageH - margin * 2;
+    const imgW = contentW;
+    const imgH = (canvas.height * imgW) / canvas.width;
+    const pageCanvasH = Math.floor((contentH / imgH) * canvas.height);
+    let yPx = 0;
+    let page = 0;
+    while (yPx < canvas.height) {
+      if (page > 0) pdf.addPage();
+      const sliceH = Math.min(pageCanvasH, canvas.height - yPx);
+      const slice = document.createElement('canvas');
+      slice.width = canvas.width;
+      slice.height = sliceH;
+      slice.getContext('2d').drawImage(canvas, 0, yPx, canvas.width, sliceH, 0, 0, canvas.width, sliceH);
+      const sliceHmm = (sliceH * imgW) / canvas.width;
+      pdf.addImage(slice.toDataURL('image/jpeg', 0.95), 'JPEG', margin, margin, imgW, sliceHmm);
+      yPx += sliceH;
+      page += 1;
+      if (page > 12) break;
+    }
+    pdf.save(`RDG-IVR-Caller-Flow-W${D?.cutoff ?? 49}.pdf`);
+  } catch (e) {
+    console.error(e);
+    alert('PDF export failed: ' + (e.message || e));
+  } finally {
+    if (host && host.parentNode) host.parentNode.removeChild(host);
+    if (btn) { btn.disabled = false; btn.textContent = 'Export PDF'; }
+  }
+}
+
+async function exportOverviewPdf_LEGACY_DISABLED() {
   const btn = document.getElementById('overview-pdf-btn');
   if (btn) { btn.disabled = true; btn.textContent = 'Preparing PDF…'; }
 
@@ -7695,7 +7902,347 @@ function showTab(name) {
     if (panel === 'peak') requestAnimationFrame(() => renderPeoplePeakCharts(window._peopleReport));
   }
   if (name === 'byrest') requestAnimationFrame(() => { if (document.getElementById('details-sankey-root')) mountDetailsSankey(); });
+  if (name === 'overview') renderOverview();
   if (name === 'settings') renderSettings();
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  IVR CALLER FLOW
+// ═══════════════════════════════════════════════════════════════
+let IVR_DATA = null;
+let IVR_ACTIVE = 'total';
+
+async function loadIvrCallerFlowData() {
+  const urls = [
+    '/api/ivr-caller-flow',
+    './ivr-caller-flow-w49.json',
+    '/ivr-caller-flow-w49.json',
+  ];
+  let lastErr = null;
+  for (const url of urls) {
+    try {
+      const r = await fetch(url, { cache: 'no-store' });
+      if (!r.ok) { lastErr = new Error(`${url} → HTTP ${r.status}`); continue; }
+      return await r.json();
+    } catch (e) {
+      lastErr = e;
+    }
+  }
+  throw lastErr || new Error('IVR data unavailable');
+}
+
+async function renderIvrCallerFlow() {
+  const el = document.getElementById('ivr-overview-mount') || document.getElementById('page-overview');
+  if (!el) return;
+  try {
+    if (!IVR_DATA) {
+      const mount = document.getElementById('ivr-overview-mount') || el;
+      mount.innerHTML = `<div class="loading">Loading IVR caller flow…</div>`;
+      IVR_DATA = await loadIvrCallerFlowData();
+    }
+    const mount = document.getElementById('ivr-overview-mount') || el;
+    paintIvrPage(mount);
+  } catch (e) {
+    const mount = document.getElementById('ivr-overview-mount') || el;
+    mount.innerHTML = `<div class="error">IVR Caller Flow failed to load: ${escHtml(e.message || String(e))}</div>`;
+  }
+}
+
+function ivrPct(n, d) { return d ? Math.round((1000 * n) / d) / 10 : 0; }
+
+function ivrRow(lab, pctVal, n, color) {
+  return `<div class="ivr-row"><div class="lab"><i class="ivr-tag ${color}"></i>${escHtml(lab)}</div><div class="val">${pctVal}%<small>${n}</small></div></div>`;
+}
+
+function ivrRenderMatch(m) {
+  if (!m) return `<p class="muted" style="margin:10px 0 0">Same-day OT match not available yet.</p>`;
+  return `<div style="margin-top:12px">
+    <div class="ivr-kpis">
+      <div class="ivr-kpi"><div class="v">${m.noHumanSessions}</div><div class="l">No-human unique calls</div></div>
+      <div class="ivr-kpi"><div class="v t-ok">${m.matchedPct}%</div><div class="l"><b>${m.matched}</b> booked same day<br>non-phone OT source</div></div>
+    </div>
+    <p class="muted" style="margin:10px 0 0">% of callers who <b>did not reach a human</b> and then appear on an OT reservation <b>created the same calendar day</b> · sources exclude Phone / Phone AI (in-house)</p>
+  </div>`;
+}
+
+function ivrRenderGuest(L, match) {
+  const T = L.uniqueBase;
+  const c = L.choices;
+  const o3 = L.opt3, o1 = L.opt1;
+  const otherN = (c.hung_up?.n || 0) + (c.opt2_hours?.n || 0) + (c.invalid?.n || 0);
+  const otherPct = (c.hung_up?.pct || 0) + (c.opt2_hours?.pct || 0) + (c.invalid?.pct || 0);
+  const no = L.noIvr || {};
+  const scopeNote = L.id === 'total' ? ' · all guest restaurants (matches TalkDesk unique BH)' : '';
+  return `
+  <div class="ivr-section">
+    <h2>${escHtml(L.label)} · first option → outcome${scopeNote}</h2>
+    <div class="ivr-legend">
+      <span><i class="ivr-dot bg-ok"></i>Human</span>
+      <span><i class="ivr-dot bg-ai"></i>Hostie AI</span>
+      <span><i class="ivr-dot bg-org"></i>Loop</span>
+      <span><i class="ivr-dot bg-bad"></i>Abandoned</span>
+      <span><i class="ivr-dot bg-warn"></i>Hours</span>
+    </div>
+    <div class="vflow">
+      <div class="vf-root"><div class="big">${T} · 100%</div><div class="lbl">${escHtml(L.label)} unique BH</div></div>
+      <div class="vf-stem"></div>
+      <div class="vf-bar-wrap"><div class="vf-cols">
+        <div class="vf-col">
+          <div class="vf-node c-ok"><div class="pct t-ok">${c.opt3_agent.pct}%</div><div class="title">Option 3 · Live Agent</div><div class="n">${c.opt3_agent.n}</div></div>
+          <div class="vf-down"></div><div class="vf-arrow"></div>
+          <div class="vf-rows">
+            ${ivrRow('Got human (queue)', o3.queueHuman.pctAll, o3.queueHuman.n, 'bg-ok')}
+            ${ivrRow('Loop → human', o3.loopHuman.pctAll, o3.loopHuman.n, 'bg-ok')}
+            ${ivrRow('Stayed Hostie AI', o3.stayedAi.pctAll, o3.stayedAi.n, 'bg-ai')}
+            ${ivrRow('Loop → still AI', o3.loopStillAi.pctAll, o3.loopStillAi.n, 'bg-org')}
+            ${ivrRow('Loop → abandoned', o3.loopAbandoned.pctAll, o3.loopAbandoned.n, 'bg-bad')}
+            ${ivrRow('Left queue', o3.leftQueue.pctAll, o3.leftQueue.n, 'bg-bad')}
+          </div>
+        </div>
+        <div class="vf-col">
+          <div class="vf-node c-ai"><div class="pct t-ai">${c.opt1_hostie.pct}%</div><div class="title">Option 1 · Hostie AI</div><div class="n">${c.opt1_hostie.n}</div></div>
+          <div class="vf-down"></div><div class="vf-arrow"></div>
+          <div class="vf-rows">
+            ${ivrRow('Exited on Hostie (no return)', o1.stopped.pctAll, o1.stopped.n, 'bg-ai')}
+            ${ivrRow('Loop → human', o1.loopHuman.pctAll, o1.loopHuman.n, 'bg-ok')}
+            ${ivrRow('Loop → abandoned', o1.loopAbandoned.pctAll, o1.loopAbandoned.n, 'bg-bad')}
+            ${ivrRow('Loop → still AI', o1.loopStillAi.pctAll, o1.loopStillAi.n, 'bg-org')}
+          </div>
+        </div>
+        <div class="vf-col">
+          <div class="vf-node c-muted"><div class="pct">${c.no_ivr.pct}%</div><div class="title">No guest IVR</div><div class="n">${c.no_ivr.n}</div></div>
+          <div class="vf-down"></div><div class="vf-arrow"></div>
+          <div class="vf-rows">
+            ${ivrRow('Hostie AI', no.ai?.pctAll || 0, no.ai?.n || 0, 'bg-ai')}
+            ${ivrRow('Abandoned', no.abandoned?.pctAll || 0, no.abandoned?.n || 0, 'bg-bad')}
+            ${ivrRow('Human', no.human?.pctAll || 0, no.human?.n || 0, 'bg-ok')}
+          </div>
+        </div>
+        <div class="vf-col">
+          <div class="vf-node c-bad"><div class="pct t-bad">${(+otherPct).toFixed(1)}%</div><div class="title">Other exits</div><div class="n">${otherN}</div></div>
+          <div class="vf-down"></div><div class="vf-arrow"></div>
+          <div class="vf-rows">
+            ${ivrRow('Hung up in IVR', c.hung_up.pct, c.hung_up.n, 'bg-bad')}
+            ${ivrRow('Option 2 · Hours', c.opt2_hours.pct, c.opt2_hours.n, 'bg-warn')}
+            ${ivrRow('Invalid key', c.invalid.pct, c.invalid.n, 'bg-muted')}
+          </div>
+        </div>
+      </div></div>
+    </div>
+  </div>
+  <div class="ivr-section">
+    <h2>Bottom line · ${T} = 100%</h2>
+    <div class="ivr-kpis">
+      <div class="ivr-kpi"><div class="v t-ok">${L.bottomAll.human.pct}%</div><div class="l"><b>${L.bottomAll.human.n}</b> human</div></div>
+      <div class="ivr-kpi"><div class="v t-ai">${L.bottomAll.ai.pct}%</div><div class="l"><b>${L.bottomAll.ai.n}</b> Hostie / AI</div></div>
+      <div class="ivr-kpi"><div class="v t-bad">${L.bottomAll.abandoned.pct}%</div><div class="l"><b>${L.bottomAll.abandoned.n}</b> never reached</div></div>
+    </div>
+    <div class="bl-sub">
+      <h3>Wanted an agent (Option 3) · ${c.opt3_agent.n} = 100%</h3>
+      <div class="ivr-kpis">
+        <div class="ivr-kpi"><div class="v t-ok">${o3.bottom.human.pct}%</div><div class="l"><b>${o3.bottom.human.n}</b> got human</div></div>
+        <div class="ivr-kpi"><div class="v t-ai">${o3.bottom.ai.pct}%</div><div class="l"><b>${o3.bottom.ai.n}</b> ended Hostie / AI</div></div>
+        <div class="ivr-kpi"><div class="v t-bad">${o3.bottom.abandoned.pct}%</div><div class="l"><b>${o3.bottom.abandoned.n}</b> abandoned</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="ivr-section">
+    <details class="ivr-box" open>
+      <summary>Details · same-day OT booking after no-human call (excl. Phone / Phone AI)</summary>
+      ${ivrRenderMatch(match)}
+    </details>
+  </div>`;
+}
+
+function ivrRenderLounge(L, match) {
+  const T = L.uniqueBase;
+  const c = L.choices || {};
+  const outs = L.byChoiceOutcomes || {};
+  const labelMap = {
+    reservations: 'Reservations', events: 'Events', hours: 'Hours of Operations',
+    timeout_agent: 'Timeout → agent/Hostie', hung_up: 'Hung up in IVR', invalid: 'Invalid',
+    no_ivr: 'No IVR / no Studio join',
+  };
+  function outcomeRows(key) {
+    const o = outs[key] || {};
+    const parts = [];
+    if (o.human) parts.push(ivrRow('→ Human', ivrPct(o.human, T), o.human, 'bg-ok'));
+    if (o.ai) parts.push(ivrRow('→ Hostie / AI', ivrPct(o.ai, T), o.ai, 'bg-ai'));
+    if (o.abandoned) parts.push(ivrRow('→ Abandoned', ivrPct(o.abandoned, T), o.abandoned, 'bg-bad'));
+    return parts.join('');
+  }
+  const order = ['reservations', 'events', 'hours', 'timeout_agent', 'hung_up', 'invalid', 'no_ivr'];
+  const keys = [...order.filter(k => c[k]), ...Object.keys(c).filter(k => !order.includes(k))];
+  return `
+  <div class="ivr-section">
+    <h2>${escHtml(L.label)} · lounge IVR</h2>
+    <div class="vflow">
+      <div class="vf-root"><div class="big">${T} · 100%</div><div class="lbl">${escHtml(L.label)} unique BH</div></div>
+      <div class="vf-stem"></div>
+      <div class="vf-bar-wrap">
+        <div class="vf-cols" style="grid-template-columns:repeat(${Math.min(keys.length, 4)},minmax(0,1fr))">
+          ${keys.map(k => {
+            const v = c[k]; const lab = labelMap[k] || k;
+            const color = k === 'reservations' ? 'c-ok' : k === 'events' ? 'c-org' : k === 'hours' ? 'c-ai' : 'c-muted';
+            return `<div class="vf-col"><div class="vf-node ${color}"><div class="pct">${v.pct}%</div><div class="title">${escHtml(lab)}</div><div class="n">${v.n} of ${T}</div></div><div class="vf-down"></div><div class="vf-arrow"></div><div class="vf-rows">${outcomeRows(k)}</div></div>`;
+          }).join('')}
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ivr-section">
+    <h2>Bottom line · ${T} = 100%</h2>
+    <div class="ivr-kpis">
+      <div class="ivr-kpi"><div class="v t-ok">${L.bottomAll.human.pct}%</div><div class="l"><b>${L.bottomAll.human.n}</b> human</div></div>
+      <div class="ivr-kpi"><div class="v t-ai">${L.bottomAll.ai.pct}%</div><div class="l"><b>${L.bottomAll.ai.n}</b> Hostie / AI</div></div>
+      <div class="ivr-kpi"><div class="v t-bad">${L.bottomAll.abandoned.pct}%</div><div class="l"><b>${L.bottomAll.abandoned.n}</b> never reached</div></div>
+    </div>
+  </div>
+  <div class="ivr-section">
+    <details class="ivr-box" open>
+      <summary>Details · same-day OT booking after no-human call (excl. Phone / Phone AI)</summary>
+      ${ivrRenderMatch(match)}
+    </details>
+  </div>`;
+}
+
+let IVR_VS_RANGE = 'week'; // week | mtd | ytd
+
+function ivrSumCompareMetrics(rows26, rows25, id, fromWeek, toWeek) {
+  const inRange = (rows) => (rows || []).filter(r =>
+    r.restaurantId === id && r.week >= fromWeek && r.week <= toWeek
+  );
+  const sum = (rows, key) => inRange(rows).reduce((s, r) => s + (Number(r[key]) || 0), 0);
+  return {
+    c26: sum(rows26, 'callsTotal'),
+    c25: sum(rows25, 'callsTotal'),
+    r26: sum(rows26, 'bookingsTotal'),
+    r25: sum(rows25, 'bookingsTotal'),
+    h26: sum(rows26, 'callsHuman'),
+    h25: sum(rows25, 'callsHuman'),
+  };
+}
+
+function buildIvrVs2025TableHtml() {
+  const week = D?.cutoff ?? 49;
+  const ids = ['claudie', 'mila', 'casa_neos', 'ava_cg', 'ava_wp'];
+  const labels = { claudie: 'Claudie', mila: 'MILA', casa_neos: 'Casa Neos', ava_cg: 'AVA CG', ava_wp: 'AVA WP' };
+  const mtdFrom = fiscalPtdFrom(week);
+  const mtdInfo = fiscalPeriodForWeek(week);
+  const ytdFrom = ANALYSIS_START_WEEK;
+  const ranges = {
+    week: { from: week, to: week, title: `W${week} vs 2025`, tab: `Week (W${week})` },
+    mtd: { from: mtdFrom, to: week, title: `${fiscalMtdHeader(week)} vs 2025`, tab: `MTD · P${mtdInfo.period} (W${mtdFrom}–W${week})` },
+    ytd: { from: ytdFrom, to: week, title: `YTD W${ytdFrom}–W${week} vs 2025`, tab: `YTD (W${ytdFrom}–W${week})` },
+  };
+  if (!ranges[IVR_VS_RANGE]) IVR_VS_RANGE = 'week';
+  const range = ranges[IVR_VS_RANGE];
+  const rows26 = D?.rows26 || [];
+  const rows25 = D?.rows25 || [];
+  const fmt = (n) => (n == null || Number.isNaN(n) ? '—' : Number(n).toLocaleString());
+  const pctH = (h, c) => (c > 0 ? ivrPct(h, c) : null);
+  const varPct = (cur, py) => {
+    if (py == null || py === 0) return { text: '—', cls: 'var-flat' };
+    const v = Math.round(((cur - py) / py) * 1000) / 10;
+    const sign = v > 0 ? '+' : '';
+    return { text: `${sign}${v}%`, cls: v > 0 ? 'var-up' : v < 0 ? 'var-down' : 'var-flat' };
+  };
+  const varPp = (cur, py) => {
+    if (cur == null || py == null) return { text: '—', cls: 'var-flat' };
+    const v = Math.round((cur - py) * 10) / 10;
+    const sign = v > 0 ? '+' : '';
+    return { text: `${sign}${v} pp`, cls: v > 0 ? 'var-up' : v < 0 ? 'var-down' : 'var-flat' };
+  };
+  const metricCells = (n26, n25) => {
+    const v = varPct(n26, n25);
+    return `<td class="col-y26">${fmt(n26)}</td><td class="col-y25">${fmt(n25)}</td><td class="col-var ${v.cls}">${v.text}</td>`;
+  };
+  const pctCells = (p26, p25) => {
+    const v = varPp(p26, p25);
+    return `<td class="col-y26">${p26 == null ? '—' : p26 + '%'}</td><td class="col-y25">${p25 == null ? '—' : p25 + '%'}</td><td class="col-var ${v.cls}">${v.text}</td>`;
+  };
+  let t26c = 0, t25c = 0, t26r = 0, t25r = 0, t26h = 0, t25h = 0;
+  const body = ids.map(id => {
+    const m = ivrSumCompareMetrics(rows26, rows25, id, range.from, range.to);
+    t26c += m.c26; t25c += m.c25; t26r += m.r26; t25r += m.r25; t26h += m.h26; t25h += m.h25;
+    return `<tr>
+      <td>${escHtml(labels[id])}</td>
+      ${metricCells(m.c26, m.c25)}
+      ${metricCells(m.r26, m.r25)}
+      ${metricCells(m.h26, m.h25)}
+      ${pctCells(pctH(m.h26, m.c26), pctH(m.h25, m.c25))}
+    </tr>`;
+  }).join('');
+  const tabs = Object.entries(ranges).map(([key, r]) =>
+    `<button type="button" class="${key === IVR_VS_RANGE ? 'active' : ''}" data-range="${key}">${escHtml(r.tab)}</button>`
+  ).join('');
+  return `
+  <div class="ivr-section" id="ivr-vs-section">
+    <h2>${escHtml(range.title)} · calls · reservations · human answered</h2>
+    <div class="ivr-vs-range no-print">${tabs}</div>
+    <p class="ivr-sub" style="margin-top:0">4-4-5 fiscal · MTD = current period to date (P1 = W1–W4, then 4, then 5…) · YTD from W${ytdFrom} · green = 2026 · gray = 2025 · % var vs PY</p>
+    <div class="table-card" style="padding:0;overflow-x:auto">
+      <table class="ivr-vs-table">
+        <thead>
+          <tr>
+            <th>Location</th>
+            <th class="col-y26">Calls ’26</th><th class="col-y25">Calls ’25</th><th class="col-var">% var</th>
+            <th class="col-y26">Res ’26</th><th class="col-y25">Res ’25</th><th class="col-var">% var</th>
+            <th class="col-y26">Human ’26</th><th class="col-y25">Human ’25</th><th class="col-var">% var</th>
+            <th class="col-y26">% Hum ’26</th><th class="col-y25">% Hum ’25</th><th class="col-var">var</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${body}
+          <tr class="total-row">
+            <td>Total</td>
+            ${metricCells(t26c, t25c)}
+            ${metricCells(t26r, t25r)}
+            ${metricCells(t26h, t25h)}
+            ${pctCells(pctH(t26h, t26c), pctH(t25h, t25c))}
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>`;
+}
+
+function paintIvrPage(el) {
+  const DATA = IVR_DATA;
+  if (!DATA?.byLocation) {
+    el.innerHTML = `<div class="error">No IVR data</div>`;
+    return;
+  }
+  if (!IVR_ACTIVE || !DATA.byLocation[IVR_ACTIVE]) {
+    IVR_ACTIVE = DATA.locations?.find(l => l.id === 'total')?.id || DATA.locations?.[0]?.id;
+  }
+  const L = DATA.byLocation[IVR_ACTIVE];
+  const match = (DATA.sameDayOtMatch && DATA.sameDayOtMatch[IVR_ACTIVE]) || null;
+  const body = !L ? '<p class="muted">No data</p>' : (L.kind === 'lounge' ? ivrRenderLounge(L, match) : ivrRenderGuest(L, match));
+  const noIvrN = L?.choices?.no_ivr?.n || 0;
+  const T = L?.uniqueBase || 0;
+  el.innerHTML = `
+    <p class="ivr-sub">Unique BH callers · ${escHtml(DATA.weekDates || DATA.week || '')} · all % of location total<br>
+    Volume = TalkDesk unique BH · Paths = Studio join · Unjoined sessions → No guest IVR${T ? ` (${noIvrN} / ${T} = ${ivrPct(noIvrN, T)}%)` : ''}</p>
+    <div class="loc-tabs no-print" id="ivr-loc-tabs">
+      ${(DATA.locations || []).map(l =>
+        `<button type="button" class="loc-tab ${l.id === IVR_ACTIVE ? 'active' : ''}" data-id="${escHtml(l.id)}">${escHtml(l.label)}</button>`
+      ).join('')}
+    </div>
+    <div id="ivr-app">${body}</div>
+    ${buildIvrVs2025TableHtml()}`;
+  el.querySelectorAll('#ivr-loc-tabs .loc-tab').forEach(btn => {
+    btn.addEventListener('click', () => {
+      IVR_ACTIVE = btn.dataset.id;
+      paintIvrPage(el);
+    });
+  });
+  el.querySelectorAll('#ivr-vs-section .ivr-vs-range button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      IVR_VS_RANGE = btn.dataset.range || 'week';
+      paintIvrPage(el);
+    });
+  });
 }
 
 function toggleSidebar() {
