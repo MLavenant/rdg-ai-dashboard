@@ -65,6 +65,12 @@ body.nav-collapsed .sidebar-toggle.floating{display:inline-flex;align-items:cent
 body.nav-collapsed .page-title-bar{padding-left:56px}
 .page-title{font-size:18px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--text);margin:0}
 .page-title-sub{font-size:12px;color:var(--muted);margin:0}
+.page-title-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-left:auto}
+.ui-version-pill{
+  display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.03em;
+  color:var(--muted);border:1px solid var(--border);background:var(--surface2);border-radius:999px;padding:5px 10px;white-space:nowrap;
+}
+.ui-version-pill b{color:var(--y26);font-weight:800}
 
 /* ── FILTERS ── */
 .filters{background:var(--surface);border-bottom:1px solid var(--border);padding:10px 24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
@@ -605,11 +611,11 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
 .ai-row td{color:var(--ai)}
 .save-hint{font-size:11px;color:var(--green);margin-left:8px}
 
-/* IVR Caller Flow (Overview) */
-#page-overview .ivr-sub{color:var(--muted);font-size:13px;margin:0 0 14px}
+/* IVR Caller Flow (Overview) — same dark palette as rest of dashboard */
+#page-overview .ivr-sub{color:var(--muted);font-size:13px;margin:0 0 14px;line-height:1.4}
 #page-overview .loc-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
 #page-overview .loc-tab{background:transparent;border:1px solid var(--border);color:var(--muted);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:13px}
-#page-overview .loc-tab.active{background:var(--surface2);color:var(--text);border-color:#3a4d6e}
+#page-overview .loc-tab.active{background:var(--surface2);color:var(--text);border-color:#3a4d6e;font-weight:700}
 #page-overview .ivr-section{margin:0 0 22px}
 #page-overview .ivr-section h2{margin:0 0 10px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
 #page-overview .ivr-legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 14px;font-size:12px;color:var(--muted)}
@@ -617,7 +623,7 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
 #page-overview .ivr-dot{width:9px;height:9px;border-radius:3px;display:inline-block}
 #page-overview .vflow{display:flex;flex-direction:column;align-items:center}
 #page-overview .vf-root{background:linear-gradient(135deg,#1d4ed8,#2563eb);border:1px solid #60a5fa;border-radius:14px;padding:12px 26px;text-align:center;min-width:260px}
-#page-overview .vf-root .big{font-size:26px;font-weight:800}
+#page-overview .vf-root .big{font-size:26px;font-weight:800;color:#fff}
 #page-overview .vf-root .lbl{font-size:12px;font-weight:600;color:#dbeafe;margin-top:2px}
 #page-overview .vf-stem{width:2px;height:20px;background:#475569}
 #page-overview .vf-bar-wrap{width:100%;position:relative;padding-top:16px}
@@ -627,21 +633,21 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
 #page-overview .vf-col{display:flex;flex-direction:column;position:relative}
 #page-overview .vf-col::before{content:'';position:absolute;top:-16px;left:50%;width:2px;height:16px;background:#475569}
 @media(max-width:1020px){#page-overview .vf-col::before{display:none}}
-#page-overview .vf-node{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;border-top:4px solid #3d8ef8;text-align:center}
-#page-overview .vf-node.c-ok{border-top-color:#34d399}#page-overview .vf-node.c-ai{border-top-color:#c4b5fd}#page-overview .vf-node.c-muted{border-top-color:#94a3b8}#page-overview .vf-node.c-bad{border-top-color:#f87171}#page-overview .vf-node.c-org{border-top-color:#fb923c}
-#page-overview .vf-node .pct{font-size:32px;font-weight:800;letter-spacing:-.03em;line-height:1}
-#page-overview .vf-node .title{font-size:13px;font-weight:700;margin-top:6px}
+#page-overview .vf-node{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;border-top:4px solid var(--y26);text-align:center}
+#page-overview .vf-node.c-ok{border-top-color:var(--human)}#page-overview .vf-node.c-ai{border-top-color:var(--ai)}#page-overview .vf-node.c-muted{border-top-color:#94a3b8}#page-overview .vf-node.c-bad{border-top-color:var(--red)}#page-overview .vf-node.c-org{border-top-color:var(--y25)}
+#page-overview .vf-node .pct{font-size:32px;font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--text)}
+#page-overview .vf-node .title{font-size:13px;font-weight:700;margin-top:6px;color:var(--text)}
 #page-overview .vf-node .n{font-size:12px;color:var(--muted);margin-top:3px}
 #page-overview .vf-down{width:2px;height:14px;background:#475569;margin:0 auto}
 #page-overview .vf-arrow{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #64748b;margin:0 auto 6px}
 #page-overview .vf-rows{display:flex;flex-direction:column;gap:6px}
 #page-overview .ivr-row{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:10px 12px}
-#page-overview .ivr-row .lab{font-size:12.5px;font-weight:650;display:flex;align-items:center;gap:7px}
-#page-overview .ivr-row .val{font-size:15px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+#page-overview .ivr-row .lab{font-size:12.5px;font-weight:650;display:flex;align-items:center;gap:7px;color:var(--text)}
+#page-overview .ivr-row .val{font-size:15px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--text)}
 #page-overview .ivr-row .val small{font-size:11px;font-weight:600;color:var(--muted);margin-left:4px}
 #page-overview .ivr-tag{width:8px;height:8px;border-radius:50%;flex-shrink:0}
-#page-overview .t-ok{color:#34d399}#page-overview .t-ai{color:#c4b5fd}#page-overview .t-bad{color:#f87171}
-#page-overview .bg-ok{background:#34d399}#page-overview .bg-ai{background:#c4b5fd}#page-overview .bg-bad{background:#f87171}#page-overview .bg-org{background:#fb923c}#page-overview .bg-warn{background:#fbbf24}#page-overview .bg-muted{background:#94a3b8}
+#page-overview .t-ok{color:var(--human)!important}#page-overview .t-ai{color:var(--ai)!important}#page-overview .t-bad{color:var(--red)!important}
+#page-overview .bg-ok{background:var(--human)!important}#page-overview .bg-ai{background:var(--ai)!important}#page-overview .bg-bad{background:var(--red)!important}#page-overview .bg-org{background:var(--y25)!important}#page-overview .bg-warn{background:#fbbf24!important}#page-overview .bg-muted{background:#94a3b8!important}
 #page-overview .ivr-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 #page-overview .ivr-kpi{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;text-align:center}
 #page-overview .ivr-kpi .v{font-size:30px;font-weight:800}
@@ -650,7 +656,7 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
 #page-overview .bl-sub{margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
 #page-overview .bl-sub h3{margin:0 0 10px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 #page-overview details.ivr-box{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 16px}
-#page-overview details.ivr-box summary{cursor:pointer;font-weight:700;font-size:13px}
+#page-overview details.ivr-box summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--text)}
 #page-overview .ivr-vs-table{width:100%;border-collapse:separate;border-spacing:0;font-size:12px;margin-top:8px}
 #page-overview .ivr-vs-table th,#page-overview .ivr-vs-table td{padding:9px 10px;border-bottom:1px solid var(--border);text-align:center;white-space:nowrap;color:var(--text)}
 #page-overview .ivr-vs-table th:first-child,#page-overview .ivr-vs-table td:first-child{text-align:left}
@@ -659,18 +665,34 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
 #page-overview .ivr-vs-range button.active{background:var(--surface2);color:var(--text);border-color:#3a4d6e;font-weight:700}
 #page-overview .ivr-vs-table thead th{font-size:10px;letter-spacing:.04em;text-transform:uppercase;font-weight:700;color:var(--muted)}
 #page-overview .ivr-vs-table tr.total-row td{font-weight:800}
-#page-overview .ivr-vs-table .col-y26{background:rgba(52,211,153,.10)}
-#page-overview .ivr-vs-table thead th.col-y26{background:rgba(52,211,153,.18);color:#6ee7b7}
+#page-overview .ivr-vs-table .col-y26{background:rgba(34,217,142,.10)}
+#page-overview .ivr-vs-table thead th.col-y26{background:rgba(34,217,142,.18);color:var(--human)}
 #page-overview .ivr-vs-table .col-y25{background:rgba(148,163,184,.08)}
 #page-overview .ivr-vs-table thead th.col-y25{background:rgba(148,163,184,.14);color:#cbd5e1}
 #page-overview .ivr-vs-table .col-var{background:rgba(15,17,24,.35)}
 #page-overview .ivr-vs-table thead th.col-var{color:var(--muted)}
-#page-overview .ivr-vs-table .var-up{color:#34d399;font-weight:700}
-#page-overview .ivr-vs-table .var-down{color:#f87171;font-weight:700}
+#page-overview .ivr-vs-table .var-up{color:var(--human);font-weight:700}
+#page-overview .ivr-vs-table .var-down{color:var(--red);font-weight:700}
 #page-overview .ivr-vs-table .var-flat{color:var(--muted);font-weight:600}
-#page-overview .ivr-vs-table tr.total-row td.col-y26{background:rgba(52,211,153,.16)}
+#page-overview .ivr-vs-table tr.total-row td.col-y26{background:rgba(34,217,142,.16)}
 #page-overview .ivr-vs-table tr.total-row td.col-y25{background:rgba(148,163,184,.14)}
 #page-overview .ivr-vs-table tr.total-row td.col-var{background:rgba(61,142,248,.10)}
+#page-overview .ivr-period-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:1100px){#page-overview .ivr-period-grid{grid-template-columns:1fr}}
+#page-overview .ivr-period-stack{display:flex;flex-direction:column;gap:14px}
+#page-overview .ivr-period-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px}
+#page-overview .ivr-period-card h3{margin:0 0 8px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+#page-overview .ui-version-chip{
+  display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.04em;
+  color:var(--muted);border:1px solid var(--border);background:var(--surface2);border-radius:999px;padding:5px 10px;
+}
+#page-overview .ui-version-chip b{color:var(--y26);font-weight:800}
+#page-overview .pdf-theme-toggle{display:inline-flex;gap:0;border:1px solid var(--border);border-radius:8px;overflow:hidden}
+#page-overview .pdf-theme-toggle button{
+  background:var(--surface2);color:var(--muted);border:none;padding:8px 12px;font-size:12px;font-weight:650;cursor:pointer;
+}
+#page-overview .pdf-theme-toggle button.active{background:var(--surface);color:var(--text)}
+#page-overview .overview-toolbar-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 
 </style>
   <!--RDG_HOURS_API--><script>window.RDG_HOURS_API="https://rdg-hours-api.plum-rat.workers.dev";</script><!--/RDG_HOURS_API-->
@@ -690,6 +712,7 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
   </div>
   <div class="sidebar-foot">
     <button class="tab-btn" data-tab="settings" onclick="showTab('settings')">Settings</button>
+    <div id="ui-version-sidebar" style="margin-top:10px;padding:0 8px;font-size:11px;color:var(--muted);line-height:1.35"></div>
   </div>
 </aside>
 
@@ -697,6 +720,9 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
 <div class="page-title-bar">
   <h1 class="page-title" id="page-title">Overview</h1>
   <p class="page-title-sub" id="page-title-sub"></p>
+  <div class="page-title-meta">
+    <span class="ui-version-pill" title="Dashboard UI build stamp">UI <b id="ui-version-pill">…</b></span>
+  </div>
 </div>
 <!-- FILTERS -->
 <div class="filters">
@@ -716,6 +742,7 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
     <span class="filter-label">Through week</span>
     <select id="f-week" onchange="applyFilters()" style="min-width:88px"></select>
   </div>
+  <div class="last-update" id="ui-version-bar" title="Dashboard UI version"></div>
 </div>
 
 <!-- PAGES -->
@@ -730,6 +757,24 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
 // ═══════════════════════════════════════════════════════════════
 //  STATE
 // ═══════════════════════════════════════════════════════════════
+/** Bump when Overview/PDF UI changes so you can confirm you're on the new build. */
+const DASHBOARD_UI_VERSION = '2026.12.11-ivr7';
+const DASHBOARD_UI_LABEL = 'IVR Overview · PDF p2 MTD+YTD';
+let OVERVIEW_PDF_THEME = localStorage.getItem('rdgOverviewPdfTheme') === 'light' ? 'light' : 'dark';
+
+function paintUiVersion() {
+  const text = `UI ${DASHBOARD_UI_VERSION}`;
+  const pill = document.getElementById('ui-version-pill');
+  if (pill) pill.textContent = DASHBOARD_UI_VERSION;
+  const bar = document.getElementById('ui-version-bar');
+  if (bar) bar.textContent = `${text} · ${DASHBOARD_UI_LABEL}`;
+  const side = document.getElementById('ui-version-sidebar');
+  if (side) side.innerHTML = `<div><b style="color:var(--y26)">${text}</b></div><div>${DASHBOARD_UI_LABEL}</div>`;
+  document.querySelectorAll('[data-ui-version]').forEach(el => { el.textContent = text; });
+  document.title = `RDG AI Impact · ${DASHBOARD_UI_VERSION}`;
+}
+paintUiVersion();
+
 let D = null;          // raw /api/compare response
 let F = {};            // current filter state
 const CHARTS = {};     // chart instances keyed by canvas id
@@ -2370,18 +2415,33 @@ function buildOverviewAiImpactTableHtml() {
   </div>`;
 }
 
+function setOverviewPdfTheme(theme) {
+  OVERVIEW_PDF_THEME = theme === 'light' ? 'light' : 'dark';
+  try { localStorage.setItem('rdgOverviewPdfTheme', OVERVIEW_PDF_THEME); } catch {}
+  document.querySelectorAll('#overview-pdf-theme-toggle button').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.theme === OVERVIEW_PDF_THEME);
+  });
+}
+
 function renderOverview() {
   const root = document.getElementById('page-overview');
   if (!root) return;
   root.innerHTML = `
   <div class="overview-toolbar no-print">
-    <div></div>
-    <button type="button" class="btn-export" id="overview-pdf-btn" onclick="exportOverviewPdf()">Export PDF</button>
+    <div class="ui-version-chip" title="Bump this stamp when Overview/PDF UI changes">UI version <b data-ui-version>${DASHBOARD_UI_VERSION}</b></div>
+    <div class="overview-toolbar-actions">
+      <div class="pdf-theme-toggle" id="overview-pdf-theme-toggle" title="PDF export theme">
+        <button type="button" data-theme="dark" class="${OVERVIEW_PDF_THEME === 'dark' ? 'active' : ''}" onclick="setOverviewPdfTheme('dark')">PDF Dark</button>
+        <button type="button" data-theme="light" class="${OVERVIEW_PDF_THEME === 'light' ? 'active' : ''}" onclick="setOverviewPdfTheme('light')">PDF White</button>
+      </div>
+      <button type="button" class="btn-export" id="overview-pdf-btn" onclick="exportOverviewPdf()">Export PDF</button>
+    </div>
   </div>
   <div id="overview-pdf-root">
     <div class="section-head" style="margin-top:0;display:none" id="overview-pdf-title">RDG AI Impact · IVR Caller Flow · W${D?.cutoff ?? 49}</div>
     <div id="ivr-overview-mount"><div class="loading">Loading IVR caller flow…</div></div>
   </div>`;
+  paintUiVersion();
   renderIvrCallerFlow();
 }
 
@@ -3155,11 +3215,165 @@ function collectOverviewScorecardRows() {
   return { rows, mtdFrom, periods };
 }
 
-/** PDF: high-contrast light capture of Overview IVR (avoids white-on-white from CSS vars). */
+/** Same brand accents as the live dashboard — used for both PDF themes. */
+function ivrPdfThemeTokens(theme) {
+  const brand = {
+    ok: '#22d98e', ai: '#b06ef5', bad: '#ff5c6a', org: '#ff9f2e', warn: '#fbbf24',
+    blue: '#3d8ef8', mutedGray: '#94a3b8',
+  };
+  if (theme === 'light') {
+    return {
+      ...brand,
+      bg: '#ffffff',
+      text: '#0f172a',
+      muted: '#5b647e',
+      card: '#f4f6fb',
+      border: '#d7dbe8',
+      line: '#b8c0d4',
+      head26: '#d8f8e9',
+      head25: '#eceff5',
+      cell26: '#eefbf5',
+      cell25: '#f5f7fb',
+      total: '#e8f1ff',
+      total26: '#c6f3dc',
+      y26Head: '#0f9f63',
+      y25Head: '#4b5568',
+    };
+  }
+  return {
+    ...brand,
+    bg: '#0d0f18',
+    text: '#eef0fb',
+    muted: '#8890b8',
+    card: '#141720',
+    border: '#252d4a',
+    line: '#475569',
+    head26: 'rgba(34,217,142,.18)',
+    head25: 'rgba(148,163,184,.14)',
+    cell26: 'rgba(34,217,142,.10)',
+    cell25: 'rgba(148,163,184,.08)',
+    total: 'rgba(61,142,248,.12)',
+    total26: 'rgba(34,217,142,.16)',
+    y26Head: '#22d98e',
+    y25Head: '#cbd5e1',
+  };
+}
+
+function ivrPdfHostCss(theme) {
+  const t = ivrPdfThemeTokens(theme);
+  return `
+    #ivr-pdf-host, #ivr-pdf-host * {
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+      box-sizing: border-box;
+    }
+    #ivr-pdf-host {
+      font-family: Segoe UI, Helvetica, Arial, sans-serif;
+      background:${t.bg} !important;
+      color:${t.text};
+    }
+    #ivr-pdf-host .section-head { display:block !important; font-size:16px; font-weight:800; color:${t.text}; margin:0 0 6px; }
+    #ivr-pdf-host .pdf-version { font-size:10px; color:${t.muted}; margin:0 0 10px; }
+    #ivr-pdf-host .ivr-sub { color:${t.muted}; font-size:11px; margin:0 0 10px; line-height:1.35; }
+    #ivr-pdf-host .ivr-section { margin:0 0 12px; }
+    #ivr-pdf-host .ivr-section h2 { color:${t.muted}; font-size:10px; letter-spacing:.06em; text-transform:uppercase; margin:0 0 8px; font-weight:700; }
+    #ivr-pdf-host .ivr-legend { color:${t.muted}; font-size:10px; display:flex; flex-wrap:wrap; gap:6px 12px; margin:0 0 8px; }
+    #ivr-pdf-host .ivr-legend span { display:inline-flex; align-items:center; gap:5px; }
+    #ivr-pdf-host .ivr-dot, #ivr-pdf-host .ivr-tag { display:inline-block; width:8px; height:8px; border-radius:2px; flex-shrink:0; }
+    #ivr-pdf-host .bg-ok { background:${t.ok} !important; }
+    #ivr-pdf-host .bg-ai { background:${t.ai} !important; }
+    #ivr-pdf-host .bg-org { background:${t.org} !important; }
+    #ivr-pdf-host .bg-bad { background:${t.bad} !important; }
+    #ivr-pdf-host .bg-warn { background:${t.warn} !important; }
+    #ivr-pdf-host .bg-muted { background:${t.mutedGray} !important; }
+    #ivr-pdf-host .t-ok { color:${t.ok} !important; }
+    #ivr-pdf-host .t-ai { color:${t.ai} !important; }
+    #ivr-pdf-host .t-bad { color:${t.bad} !important; }
+    #ivr-pdf-host .vflow { display:flex; flex-direction:column; align-items:center; }
+    #ivr-pdf-host .vf-root {
+      background:linear-gradient(135deg,#1d4ed8,#2563eb) !important; color:#fff !important;
+      border:1px solid #60a5fa !important; border-radius:10px; padding:8px 18px; text-align:center; min-width:200px;
+    }
+    #ivr-pdf-host .vf-root .big { font-size:20px; font-weight:800; color:#fff !important; }
+    #ivr-pdf-host .vf-root .lbl { font-size:11px; margin-top:2px; color:#dbeafe !important; }
+    #ivr-pdf-host .vf-stem, #ivr-pdf-host .vf-down { width:2px; background:${t.line} !important; margin:0 auto; }
+    #ivr-pdf-host .vf-stem { height:12px; }
+    #ivr-pdf-host .vf-down { height:8px; }
+    #ivr-pdf-host .vf-arrow { width:0; height:0; border-left:4px solid transparent; border-right:4px solid transparent; border-top:5px solid ${t.line}; margin:0 auto 4px; }
+    #ivr-pdf-host .vf-bar-wrap { width:100%; position:relative; padding-top:10px; }
+    #ivr-pdf-host .vf-bar-wrap::before { content:''; position:absolute; top:0; left:12.5%; right:12.5%; height:2px; background:${t.line} !important; }
+    #ivr-pdf-host .vf-cols { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; width:100%; }
+    #ivr-pdf-host .vf-col { display:flex; flex-direction:column; position:relative; }
+    #ivr-pdf-host .vf-col::before { content:''; position:absolute; top:-10px; left:50%; width:2px; height:10px; background:${t.line} !important; }
+    #ivr-pdf-host .vf-node {
+      background:${t.card} !important; border:1px solid ${t.border} !important; border-radius:8px; padding:8px;
+      text-align:center; border-top:4px solid ${t.blue} !important; color:${t.text};
+    }
+    #ivr-pdf-host .vf-node.c-ok { border-top-color:${t.ok} !important; }
+    #ivr-pdf-host .vf-node.c-ai { border-top-color:${t.ai} !important; }
+    #ivr-pdf-host .vf-node.c-muted { border-top-color:${t.mutedGray} !important; }
+    #ivr-pdf-host .vf-node.c-bad { border-top-color:${t.bad} !important; }
+    #ivr-pdf-host .vf-node.c-org { border-top-color:${t.org} !important; }
+    #ivr-pdf-host .vf-node .pct { font-size:22px; font-weight:800; color:${t.text}; }
+    #ivr-pdf-host .vf-node .pct.t-ok, #ivr-pdf-host .vf-node.c-ok .pct { color:${t.ok} !important; }
+    #ivr-pdf-host .vf-node .pct.t-ai, #ivr-pdf-host .vf-node.c-ai .pct { color:${t.ai} !important; }
+    #ivr-pdf-host .vf-node .pct.t-bad, #ivr-pdf-host .vf-node.c-bad .pct { color:${t.bad} !important; }
+    #ivr-pdf-host .vf-node .title { font-size:11px; font-weight:700; margin-top:3px; color:${t.text}; }
+    #ivr-pdf-host .vf-node .n { font-size:10px; color:${t.muted}; margin-top:1px; }
+    #ivr-pdf-host .vf-rows { display:flex; flex-direction:column; gap:4px; }
+    #ivr-pdf-host .ivr-kpis { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+    #ivr-pdf-host .ivr-row, #ivr-pdf-host .ivr-kpi {
+      background:${t.card} !important; border:1px solid ${t.border} !important; border-radius:7px; padding:6px 8px;
+    }
+    #ivr-pdf-host .ivr-row { display:flex; justify-content:space-between; align-items:center; gap:6px; }
+    #ivr-pdf-host .ivr-row .lab { font-size:10px; font-weight:650; display:flex; align-items:center; gap:5px; color:${t.text}; }
+    #ivr-pdf-host .ivr-row .val { font-size:12px; font-weight:800; color:${t.text}; }
+    #ivr-pdf-host .ivr-row .val small { color:${t.muted}; font-size:9px; margin-left:3px; }
+    #ivr-pdf-host .ivr-kpi { text-align:center; }
+    #ivr-pdf-host .ivr-kpi .v { font-size:20px; font-weight:800; }
+    #ivr-pdf-host .ivr-kpi .l { font-size:10px; color:${t.muted}; margin-top:2px; }
+    #ivr-pdf-host .ivr-kpi .l b { color:${t.text}; }
+    #ivr-pdf-host .bl-sub { margin-top:8px; padding-top:8px; border-top:1px solid ${t.border}; }
+    #ivr-pdf-host .bl-sub h3 { color:${t.muted}; font-size:10px; letter-spacing:.06em; text-transform:uppercase; margin:0 0 6px; }
+    #ivr-pdf-host .no-print, #ivr-pdf-host .loc-tabs { display:none !important; }
+    #ivr-pdf-host details.ivr-box { display:none !important; }
+    #ivr-pdf-host .ivr-period-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    #ivr-pdf-host .ivr-period-stack { display:flex; flex-direction:column; gap:12px; }
+    #ivr-pdf-host .ivr-period-card { background:${t.card}; border:1px solid ${t.border}; border-radius:8px; padding:8px 10px; }
+    #ivr-pdf-host .ivr-period-card h3 { margin:0 0 6px; font-size:10px; letter-spacing:.04em; text-transform:uppercase; color:${t.muted}; }
+    #ivr-pdf-host #ivr-pdf-mtd-ytd-block > h2,
+    #ivr-pdf-host #ivr-pdf-week-block > h2 { color:${t.muted}; font-size:10px; letter-spacing:.06em; text-transform:uppercase; margin:0 0 8px; font-weight:700; }
+    #ivr-pdf-host .table-card { background:${t.card} !important; border:1px solid ${t.border} !important; border-radius:8px; overflow:hidden; }
+    #ivr-pdf-host .ivr-vs-table { width:100%; border-collapse:collapse; font-size:8.5px; }
+    #ivr-pdf-host .ivr-vs-table th, #ivr-pdf-host .ivr-vs-table td {
+      padding:3px 4px; border-bottom:1px solid ${t.border}; text-align:center; color:${t.text}; white-space:nowrap;
+    }
+    #ivr-pdf-host .ivr-vs-table th:first-child, #ivr-pdf-host .ivr-vs-table td:first-child { text-align:left; }
+    #ivr-pdf-host .ivr-vs-table thead th { font-size:7.5px; text-transform:uppercase; letter-spacing:.03em; color:${t.muted}; }
+    #ivr-pdf-host .ivr-vs-table .col-y26 { background:${t.cell26} !important; }
+    #ivr-pdf-host .ivr-vs-table thead th.col-y26 { background:${t.head26} !important; color:${t.y26Head} !important; }
+    #ivr-pdf-host .ivr-vs-table .col-y25 { background:${t.cell25} !important; }
+    #ivr-pdf-host .ivr-vs-table thead th.col-y25 { background:${t.head25} !important; color:${t.y25Head} !important; }
+    #ivr-pdf-host .ivr-vs-table .col-var { background:transparent !important; }
+    #ivr-pdf-host .ivr-vs-table .var-up { color:${t.ok} !important; font-weight:700; }
+    #ivr-pdf-host .ivr-vs-table .var-down { color:${t.bad} !important; font-weight:700; }
+    #ivr-pdf-host .ivr-vs-table .var-flat { color:${t.muted} !important; }
+    #ivr-pdf-host .ivr-vs-table tr.total-row td { font-weight:800; background:${t.total} !important; }
+    #ivr-pdf-host .ivr-vs-table tr.total-row td.col-y26 { background:${t.total26} !important; }
+    #ivr-pdf-host .ivr-vs-table tr.total-row td.col-y25 { background:${t.head25} !important; }
+    #ivr-pdf-host .muted { color:${t.muted} !important; }
+    #ivr-pdf-host .pdf-page2 { margin-top:8px; }
+  `;
+}
+
+/** PDF: p1 = IVR tree + Week; p2 = MTD + YTD stacked; p3 = Details. */
 async function exportOverviewPdf() {
   const btn = document.getElementById('overview-pdf-btn');
   if (btn) { btn.disabled = true; btn.textContent = 'Preparing PDF…'; }
 
+  const theme = OVERVIEW_PDF_THEME === 'light' ? 'light' : 'dark';
+  const tokens = ivrPdfThemeTokens(theme);
+  const themeLabel = theme === 'light' ? 'White' : 'Dark';
   let host = null;
   try {
     const { JsPDF } = await ensurePdfLibs();
@@ -3167,151 +3381,99 @@ async function exportOverviewPdf() {
     const root = document.getElementById('overview-pdf-root');
     if (!root) throw new Error('Overview PDF root missing');
 
-    // Off-screen light-theme clone so PDF is readable (dark UI vars don't survive canvas).
     host = document.createElement('div');
     host.id = 'ivr-pdf-host';
+    host.dataset.theme = theme;
     host.setAttribute('aria-hidden', 'true');
     Object.assign(host.style, {
-      position: 'fixed', left: '-10000px', top: '0', width: '1280px',
-      background: '#ffffff', color: '#111827', zIndex: '-1', padding: '24px',
+      position: 'fixed', left: '-10000px', top: '0', width: '1440px',
+      background: tokens.bg, color: tokens.text, zIndex: '-1', padding: '18px 20px',
       boxSizing: 'border-box',
     });
     const style = document.createElement('style');
-    style.textContent = `
-      #ivr-pdf-host, #ivr-pdf-host * {
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-        color: #111827 !important;
-        border-color: #d1d5db !important;
-      }
-      #ivr-pdf-host { font-family: Segoe UI, Helvetica, Arial, sans-serif; background:#fff !important; }
-      #ivr-pdf-host .section-head { display:block !important; font-size:18px; font-weight:800; color:#111827 !important; margin:0 0 12px; }
-      #ivr-pdf-host .ivr-sub { color:#4b5563 !important; font-size:12px; margin:0 0 14px; line-height:1.4; }
-      #ivr-pdf-host .ivr-section { margin:0 0 18px; }
-      #ivr-pdf-host .ivr-section h2 { color:#6b7280 !important; font-size:11px; letter-spacing:.06em; text-transform:uppercase; margin:0 0 10px; }
-      #ivr-pdf-host .ivr-legend { color:#4b5563 !important; font-size:11px; display:flex; flex-wrap:wrap; gap:8px 14px; margin:0 0 12px; }
-      #ivr-pdf-host .ivr-dot, #ivr-pdf-host .ivr-tag { display:inline-block; width:8px; height:8px; border-radius:2px; }
-      #ivr-pdf-host .bg-ok { background:#059669 !important; }
-      #ivr-pdf-host .bg-ai { background:#7c3aed !important; }
-      #ivr-pdf-host .bg-org { background:#ea580c !important; }
-      #ivr-pdf-host .bg-bad { background:#dc2626 !important; }
-      #ivr-pdf-host .bg-warn { background:#d97706 !important; }
-      #ivr-pdf-host .bg-muted { background:#6b7280 !important; }
-      #ivr-pdf-host .vflow { display:flex; flex-direction:column; align-items:center; }
-      #ivr-pdf-host .vf-root {
-        background:linear-gradient(135deg,#1d4ed8,#2563eb) !important; color:#fff !important;
-        border:1px solid #1e40af !important; border-radius:12px; padding:12px 22px; text-align:center; min-width:240px;
-      }
-      #ivr-pdf-host .vf-root .big, #ivr-pdf-host .vf-root .lbl { color:#fff !important; }
-      #ivr-pdf-host .vf-root .big { font-size:24px; font-weight:800; }
-      #ivr-pdf-host .vf-root .lbl { font-size:12px; margin-top:2px; }
-      #ivr-pdf-host .vf-stem, #ivr-pdf-host .vf-down { width:2px; background:#9ca3af !important; margin:0 auto; }
-      #ivr-pdf-host .vf-stem { height:16px; }
-      #ivr-pdf-host .vf-down { height:12px; }
-      #ivr-pdf-host .vf-arrow { width:0; height:0; border-left:5px solid transparent; border-right:5px solid transparent; border-top:6px solid #9ca3af; margin:0 auto 6px; }
-      #ivr-pdf-host .vf-bar-wrap { width:100%; position:relative; padding-top:14px; }
-      #ivr-pdf-host .vf-bar-wrap::before { content:''; position:absolute; top:0; left:12.5%; right:12.5%; height:2px; background:#9ca3af !important; }
-      #ivr-pdf-host .vf-cols { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; width:100%; }
-      #ivr-pdf-host .vf-col { display:flex; flex-direction:column; position:relative; }
-      #ivr-pdf-host .vf-col::before { content:''; position:absolute; top:-14px; left:50%; width:2px; height:14px; background:#9ca3af !important; }
-      #ivr-pdf-host .vf-node {
-        background:#f9fafb !important; border:1px solid #d1d5db !important; border-radius:10px; padding:12px; text-align:center; border-top:4px solid #2563eb !important;
-      }
-      #ivr-pdf-host .vf-node.c-ok { border-top-color:#059669 !important; }
-      #ivr-pdf-host .vf-node.c-ai { border-top-color:#7c3aed !important; }
-      #ivr-pdf-host .vf-node.c-muted { border-top-color:#6b7280 !important; }
-      #ivr-pdf-host .vf-node.c-bad { border-top-color:#dc2626 !important; }
-      #ivr-pdf-host .vf-node.c-org { border-top-color:#ea580c !important; }
-      #ivr-pdf-host .vf-node .pct { font-size:28px; font-weight:800; color:#111827 !important; }
-      #ivr-pdf-host .vf-node .title { font-size:12px; font-weight:700; margin-top:4px; color:#111827 !important; }
-      #ivr-pdf-host .vf-node .n { font-size:11px; color:#6b7280 !important; margin-top:2px; }
-      #ivr-pdf-host .t-ok { color:#059669 !important; }
-      #ivr-pdf-host .t-ai { color:#7c3aed !important; }
-      #ivr-pdf-host .t-bad { color:#dc2626 !important; }
-      #ivr-pdf-host .vf-rows, #ivr-pdf-host .ivr-kpis { display:flex; flex-direction:column; gap:6px; }
-      #ivr-pdf-host .ivr-kpis { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
-      #ivr-pdf-host .ivr-row, #ivr-pdf-host .ivr-kpi {
-        background:#f9fafb !important; border:1px solid #e5e7eb !important; border-radius:8px; padding:10px 12px;
-      }
-      #ivr-pdf-host .ivr-row { display:flex; justify-content:space-between; align-items:center; gap:8px; }
-      #ivr-pdf-host .ivr-row .lab { font-size:12px; font-weight:650; display:flex; align-items:center; gap:6px; color:#111827 !important; }
-      #ivr-pdf-host .ivr-row .val { font-size:14px; font-weight:800; color:#111827 !important; }
-      #ivr-pdf-host .ivr-row .val small { color:#6b7280 !important; font-size:11px; margin-left:4px; }
-      #ivr-pdf-host .ivr-kpi { text-align:center; }
-      #ivr-pdf-host .ivr-kpi .v { font-size:26px; font-weight:800; }
-      #ivr-pdf-host .ivr-kpi .l { font-size:12px; color:#6b7280 !important; margin-top:4px; }
-      #ivr-pdf-host .ivr-kpi .l b { color:#111827 !important; }
-      #ivr-pdf-host .bl-sub { margin-top:14px; padding-top:12px; border-top:1px solid #e5e7eb !important; }
-      #ivr-pdf-host .bl-sub h3 { color:#6b7280 !important; font-size:11px; letter-spacing:.06em; text-transform:uppercase; margin:0 0 8px; }
-      #ivr-pdf-host details.ivr-box { background:#f9fafb !important; border:1px solid #e5e7eb !important; border-radius:10px; padding:12px 14px; }
-      #ivr-pdf-host details.ivr-box summary { font-weight:700; font-size:13px; color:#111827 !important; }
-      #ivr-pdf-host .no-print { display:none !important; }
-      #ivr-pdf-host .table-card { background:#fff !important; border:1px solid #e5e7eb !important; border-radius:10px; overflow:hidden; }
-      #ivr-pdf-host .ivr-vs-table { width:100%; border-collapse:collapse; font-size:11px; }
-      #ivr-pdf-host .ivr-vs-table th, #ivr-pdf-host .ivr-vs-table td {
-        padding:7px 8px; border-bottom:1px solid #e5e7eb !important; text-align:center; color:#111827 !important;
-      }
-      #ivr-pdf-host .ivr-vs-table th:first-child, #ivr-pdf-host .ivr-vs-table td:first-child { text-align:left; }
-      #ivr-pdf-host .ivr-vs-range { display:none !important; }
-      #ivr-pdf-host .ivr-vs-table thead th { font-size:9px; text-transform:uppercase; letter-spacing:.04em; color:#4b5563 !important; }
-      #ivr-pdf-host .ivr-vs-table .col-y26 { background:#ecfdf5 !important; }
-      #ivr-pdf-host .ivr-vs-table .col-y25 { background:#f3f4f6 !important; }
-      #ivr-pdf-host .ivr-vs-table .col-var { background:#fff !important; }
-      #ivr-pdf-host .ivr-vs-table .var-up { color:#059669 !important; font-weight:700; }
-      #ivr-pdf-host .ivr-vs-table .var-down { color:#dc2626 !important; font-weight:700; }
-      #ivr-pdf-host .ivr-vs-table .var-flat { color:#6b7280 !important; }
-      #ivr-pdf-host .ivr-vs-table tr.total-row td { font-weight:800; background:#eff6ff !important; }
-      #ivr-pdf-host .ivr-vs-table tr.total-row td.col-y26 { background:#d1fae5 !important; }
-      #ivr-pdf-host .ivr-vs-table tr.total-row td.col-y25 { background:#e5e7eb !important; }
-      #ivr-pdf-host .muted { color:#6b7280 !important; }
-    `;
+    style.textContent = ivrPdfHostCss(theme);
     host.appendChild(style);
 
     const clone = root.cloneNode(true);
     const titleEl = clone.querySelector('#overview-pdf-title');
-    if (titleEl) titleEl.style.display = 'block';
+    if (titleEl) {
+      titleEl.style.display = 'block';
+      titleEl.textContent = `RDG AI Impact · IVR Caller Flow · W${D?.cutoff ?? 49} · Week`;
+    }
+    const ver = document.createElement('div');
+    ver.className = 'pdf-version';
+    ver.textContent = `UI ${DASHBOARD_UI_VERSION} · PDF ${themeLabel}`;
+    if (titleEl && titleEl.parentNode) titleEl.parentNode.insertBefore(ver, titleEl.nextSibling);
+    else clone.prepend(ver);
     clone.querySelectorAll('.no-print, .loc-tabs').forEach(n => n.remove());
-    // Keep Details open in PDF
-    clone.querySelectorAll('details').forEach(d => d.setAttribute('open', ''));
-    host.appendChild(clone);
+
+    const mtdYtd = clone.querySelector('#ivr-pdf-mtd-ytd-block');
+    const detailsNodes = [...clone.querySelectorAll('details.ivr-box')];
+
+    const page2 = document.createElement('div');
+    page2.className = 'pdf-page2';
+    page2.id = 'ivr-pdf-page2';
+    page2.innerHTML = `<div class="section-head">RDG AI Impact · MTD + YTD · W${D?.cutoff ?? 49}</div>
+      <div class="pdf-version">UI ${DASHBOARD_UI_VERSION} · PDF ${themeLabel}</div>`;
+    if (mtdYtd) {
+      mtdYtd.style.marginTop = '0';
+      page2.appendChild(mtdYtd);
+    }
+
+    const page3 = document.createElement('div');
+    page3.className = 'pdf-page3';
+    page3.id = 'ivr-pdf-page3';
+    page3.innerHTML = `<div class="section-head">Details · same-day OT after no-human (excl. Phone / Phone AI)</div>
+      <div class="pdf-version">UI ${DASHBOARD_UI_VERSION} · PDF ${themeLabel}</div>`;
+    detailsNodes.forEach(d => {
+      d.setAttribute('open', '');
+      d.style.display = 'block';
+      page3.appendChild(d.cloneNode(true));
+      d.remove();
+    });
+
+    const page1 = document.createElement('div');
+    page1.id = 'ivr-pdf-page1';
+    page1.appendChild(clone);
+    host.appendChild(page1);
+    if (mtdYtd || page2.querySelector('#ivr-pdf-mtd-ytd-block')) host.appendChild(page2);
+    if (page3.querySelector('details')) host.appendChild(page3);
     document.body.appendChild(host);
 
-    // Allow layout
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
-
-    const canvas = await html2canvas(host, {
-      scale: 2,
-      backgroundColor: '#ffffff',
-      useCORS: true,
-      logging: false,
-      windowWidth: 1280,
-    });
 
     const pdf = new JsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4', compress: true });
     const pageW = pdf.internal.pageSize.getWidth();
     const pageH = pdf.internal.pageSize.getHeight();
-    const margin = 8;
+    const margin = 7;
     const contentW = pageW - margin * 2;
     const contentH = pageH - margin * 2;
-    const imgW = contentW;
-    const imgH = (canvas.height * imgW) / canvas.width;
-    const pageCanvasH = Math.floor((contentH / imgH) * canvas.height);
-    let yPx = 0;
-    let page = 0;
-    while (yPx < canvas.height) {
-      if (page > 0) pdf.addPage();
-      const sliceH = Math.min(pageCanvasH, canvas.height - yPx);
-      const slice = document.createElement('canvas');
-      slice.width = canvas.width;
-      slice.height = sliceH;
-      slice.getContext('2d').drawImage(canvas, 0, yPx, canvas.width, sliceH, 0, 0, canvas.width, sliceH);
-      const sliceHmm = (sliceH * imgW) / canvas.width;
-      pdf.addImage(slice.toDataURL('image/jpeg', 0.95), 'JPEG', margin, margin, imgW, sliceHmm);
-      yPx += sliceH;
-      page += 1;
-      if (page > 12) break;
+
+    async function addFittedPage(el, { addPage = false } = {}) {
+      if (!el) return;
+      if (addPage) pdf.addPage();
+      const canvas = await html2canvas(el, {
+        scale: 2,
+        backgroundColor: tokens.bg,
+        useCORS: true,
+        logging: false,
+        windowWidth: 1440,
+      });
+      const ratio = Math.min(contentW / canvas.width, contentH / canvas.height);
+      const imgW = canvas.width * ratio;
+      const imgH = canvas.height * ratio;
+      const x = margin + (contentW - imgW) / 2;
+      const y = margin + (contentH - imgH) / 2;
+      pdf.addImage(canvas.toDataURL('image/jpeg', 0.95), 'JPEG', x, y, imgW, imgH);
     }
-    pdf.save(`RDG-IVR-Caller-Flow-W${D?.cutoff ?? 49}.pdf`);
+
+    await addFittedPage(host.querySelector('#ivr-pdf-page1'));
+    const p2 = host.querySelector('#ivr-pdf-page2');
+    if (p2) await addFittedPage(p2, { addPage: true });
+    const p3 = host.querySelector('#ivr-pdf-page3');
+    if (p3) await addFittedPage(p3, { addPage: true });
+
+    pdf.save(`RDG-IVR-Caller-Flow-W${D?.cutoff ?? 49}-${theme}.pdf`);
   } catch (e) {
     console.error(e);
     alert('PDF export failed: ' + (e.message || e));
@@ -8106,8 +8268,6 @@ function ivrRenderLounge(L, match) {
   </div>`;
 }
 
-let IVR_VS_RANGE = 'week'; // week | mtd | ytd
-
 function ivrSumCompareMetrics(rows26, rows25, id, fromWeek, toWeek) {
   const inRange = (rows) => (rows || []).filter(r =>
     r.restaurantId === id && r.week >= fromWeek && r.week <= toWeek
@@ -8120,23 +8280,30 @@ function ivrSumCompareMetrics(rows26, rows25, id, fromWeek, toWeek) {
     r25: sum(rows25, 'bookingsTotal'),
     h26: sum(rows26, 'callsHuman'),
     h25: sum(rows25, 'callsHuman'),
+    a26: sum(rows26, 'callsAI'),
+    a25: sum(rows25, 'callsAI'),
+    x26: sum(rows26, 'callsAbandoned'),
+    x25: sum(rows25, 'callsAbandoned'),
   };
 }
 
-function buildIvrVs2025TableHtml() {
-  const week = D?.cutoff ?? 49;
+function ivrOutcomeStripHtml(title, m) {
+  const T = (m.c26 || 0);
+  const h = m.h26 || 0, a = m.a26 || 0, x = m.x26 || 0;
+  return `
+  <div class="ivr-period-card">
+    <h3>${escHtml(title)} · ${T.toLocaleString()} unique BH = 100%</h3>
+    <div class="ivr-kpis">
+      <div class="ivr-kpi"><div class="v t-ok">${ivrPct(h, T)}%</div><div class="l"><b>${h.toLocaleString()}</b> human</div></div>
+      <div class="ivr-kpi"><div class="v t-ai">${ivrPct(a, T)}%</div><div class="l"><b>${a.toLocaleString()}</b> Hostie / AI</div></div>
+      <div class="ivr-kpi"><div class="v t-bad">${ivrPct(x, T)}%</div><div class="l"><b>${x.toLocaleString()}</b> abandoned</div></div>
+    </div>
+  </div>`;
+}
+
+function buildIvrVsTableForRange(range) {
   const ids = ['claudie', 'mila', 'casa_neos', 'ava_cg', 'ava_wp'];
   const labels = { claudie: 'Claudie', mila: 'MILA', casa_neos: 'Casa Neos', ava_cg: 'AVA CG', ava_wp: 'AVA WP' };
-  const mtdFrom = fiscalPtdFrom(week);
-  const mtdInfo = fiscalPeriodForWeek(week);
-  const ytdFrom = ANALYSIS_START_WEEK;
-  const ranges = {
-    week: { from: week, to: week, title: `W${week} vs 2025`, tab: `Week (W${week})` },
-    mtd: { from: mtdFrom, to: week, title: `${fiscalMtdHeader(week)} vs 2025`, tab: `MTD · P${mtdInfo.period} (W${mtdFrom}–W${week})` },
-    ytd: { from: ytdFrom, to: week, title: `YTD W${ytdFrom}–W${week} vs 2025`, tab: `YTD (W${ytdFrom}–W${week})` },
-  };
-  if (!ranges[IVR_VS_RANGE]) IVR_VS_RANGE = 'week';
-  const range = ranges[IVR_VS_RANGE];
   const rows26 = D?.rows26 || [];
   const rows25 = D?.rows25 || [];
   const fmt = (n) => (n == null || Number.isNaN(n) ? '—' : Number(n).toLocaleString());
@@ -8173,14 +8340,9 @@ function buildIvrVs2025TableHtml() {
       ${pctCells(pctH(m.h26, m.c26), pctH(m.h25, m.c25))}
     </tr>`;
   }).join('');
-  const tabs = Object.entries(ranges).map(([key, r]) =>
-    `<button type="button" class="${key === IVR_VS_RANGE ? 'active' : ''}" data-range="${key}">${escHtml(r.tab)}</button>`
-  ).join('');
   return `
-  <div class="ivr-section" id="ivr-vs-section">
-    <h2>${escHtml(range.title)} · calls · reservations · human answered</h2>
-    <div class="ivr-vs-range no-print">${tabs}</div>
-    <p class="ivr-sub" style="margin-top:0">4-4-5 fiscal · MTD = current period to date (P1 = W1–W4, then 4, then 5…) · YTD from W${ytdFrom} · green = 2026 · gray = 2025 · % var vs PY</p>
+  <div class="ivr-period-card">
+    <h3>${escHtml(range.title)} · vs 2025</h3>
     <div class="table-card" style="padding:0;overflow-x:auto">
       <table class="ivr-vs-table">
         <thead>
@@ -8203,6 +8365,54 @@ function buildIvrVs2025TableHtml() {
           </tr>
         </tbody>
       </table>
+    </div>
+  </div>`;
+}
+
+function ivrPeriodRanges() {
+  const week = D?.cutoff ?? 49;
+  const mtdFrom = fiscalPtdFrom(week);
+  const mtdInfo = fiscalPeriodForWeek(week);
+  const ytdFrom = ANALYSIS_START_WEEK;
+  return {
+    week: { from: week, to: week, title: `Week · W${week}`, short: `W${week}` },
+    mtd: { from: mtdFrom, to: week, title: `MTD · ${fiscalMtdHeader(week)}`, short: `P${mtdInfo.period} W${mtdFrom}–W${week}` },
+    ytd: { from: ytdFrom, to: week, title: `YTD · W${ytdFrom}–W${week}`, short: `W${ytdFrom}–W${week}` },
+  };
+}
+
+function ivrPeriodBlockHtml(range, metrics) {
+  return `
+  <div class="ivr-period-stack" data-period="${escHtml(range.short)}">
+    ${ivrOutcomeStripHtml(range.title, metrics)}
+    ${buildIvrVsTableForRange(range)}
+  </div>`;
+}
+
+function buildIvrWeekMtdBlockHtml() {
+  const ranges = ivrPeriodRanges();
+  const ids = ['claudie', 'mila', 'casa_neos', 'ava_cg', 'ava_wp'];
+  const rows26 = D?.rows26 || [];
+  const rows25 = D?.rows25 || [];
+  const totalMetrics = (range) => ids.reduce((acc, id) => {
+    const m = ivrSumCompareMetrics(rows26, rows25, id, range.from, range.to);
+    acc.c26 += m.c26; acc.h26 += m.h26; acc.a26 += m.a26; acc.x26 += m.x26;
+    return acc;
+  }, { c26: 0, h26: 0, a26: 0, x26: 0 });
+  return `
+  <div class="ivr-section" id="ivr-vs-section">
+    <div id="ivr-pdf-week-block">
+      <h2>Week · outcomes &amp; vs 2025</h2>
+      <p class="ivr-sub" style="margin-top:0">Week = ${ranges.week.short} · green = human · purple = Hostie/AI · red = abandoned · table = 2026 vs 2025</p>
+      ${ivrPeriodBlockHtml(ranges.week, totalMetrics(ranges.week))}
+    </div>
+    <div id="ivr-pdf-mtd-ytd-block" style="margin-top:22px">
+      <h2>MTD + YTD · outcomes &amp; vs 2025</h2>
+      <p class="ivr-sub" style="margin-top:0">4-4-5 fiscal · MTD = ${ranges.mtd.short} · YTD = ${ranges.ytd.short} · stacked for PDF page 2</p>
+      <div class="ivr-period-stack">
+        ${ivrPeriodBlockHtml(ranges.mtd, totalMetrics(ranges.mtd))}
+        ${ivrPeriodBlockHtml(ranges.ytd, totalMetrics(ranges.ytd))}
+      </div>
     </div>
   </div>`;
 }
@@ -8230,16 +8440,10 @@ function paintIvrPage(el) {
       ).join('')}
     </div>
     <div id="ivr-app">${body}</div>
-    ${buildIvrVs2025TableHtml()}`;
+    ${buildIvrWeekMtdBlockHtml()}`;
   el.querySelectorAll('#ivr-loc-tabs .loc-tab').forEach(btn => {
     btn.addEventListener('click', () => {
       IVR_ACTIVE = btn.dataset.id;
-      paintIvrPage(el);
-    });
-  });
-  el.querySelectorAll('#ivr-vs-section .ivr-vs-range button').forEach(btn => {
-    btn.addEventListener('click', () => {
-      IVR_VS_RANGE = btn.dataset.range || 'week';
       paintIvrPage(el);
     });
   });
