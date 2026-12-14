@@ -758,8 +758,8 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
 //  STATE
 // ═══════════════════════════════════════════════════════════════
 /** Bump when Overview/PDF UI changes so you can confirm you're on the new build. */
-const DASHBOARD_UI_VERSION = '2026.12.11-ivr8';
-const DASHBOARD_UI_LABEL = 'IVR Overview · PDF p1 tree · p2 Last+MTD';
+const DASHBOARD_UI_VERSION = '2026.12.14-w50';
+const DASHBOARD_UI_LABEL = 'Through W50 · IVR tree Studio W49';
 let OVERVIEW_PDF_THEME = localStorage.getItem('rdgOverviewPdfTheme') === 'light' ? 'light' : 'dark';
 
 function paintUiVersion() {
@@ -8426,8 +8426,17 @@ function paintIvrPage(el) {
   const body = !L ? '<p class="muted">No data</p>' : (L.kind === 'lounge' ? ivrRenderLounge(L, match) : ivrRenderGuest(L, match));
   const noIvrN = L?.choices?.no_ivr?.n || 0;
   const T = L?.uniqueBase || 0;
+  const ivrWeekNote = (() => {
+    const m = String(DATA.week || '').match(/W(\d+)/i);
+    const ivrW = m ? Number(m[1]) : null;
+    const cut = D?.cutoff;
+    if (ivrW && cut && ivrW !== cut) {
+      return `<br><b>IVR path tree = W${ivrW}</b> (latest Studio export) · Week/MTD tables = through <b>W${cut}</b>`;
+    }
+    return '';
+  })();
   el.innerHTML = `
-    <p class="ivr-sub">Unique BH callers · ${escHtml(DATA.weekDates || DATA.week || '')} · all % of location total<br>
+    <p class="ivr-sub">Unique BH callers · ${escHtml(DATA.weekDates || DATA.week || '')} · all % of location total${ivrWeekNote}<br>
     Volume = TalkDesk unique BH · Paths = Studio join · Unjoined sessions → No guest IVR${T ? ` (${noIvrN} / ${T} = ${ivrPct(noIvrN, T)}%)` : ''}</p>
     <div class="loc-tabs no-print" id="ivr-loc-tabs">
       ${(DATA.locations || []).map(l =>
