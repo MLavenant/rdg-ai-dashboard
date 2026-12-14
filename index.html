@@ -758,8 +758,8 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
 //  STATE
 // ═══════════════════════════════════════════════════════════════
 /** Bump when Overview/PDF UI changes so you can confirm you're on the new build. */
-const DASHBOARD_UI_VERSION = '2026.12.14-w50';
-const DASHBOARD_UI_LABEL = 'Through W50 · IVR tree Studio W49';
+const DASHBOARD_UI_VERSION = '2026.12.14-w50c';
+const DASHBOARD_UI_LABEL = 'Through W50 · Studio IVR W50';
 let OVERVIEW_PDF_THEME = localStorage.getItem('rdgOverviewPdfTheme') === 'light' ? 'light' : 'dark';
 
 function paintUiVersion() {
@@ -8079,7 +8079,9 @@ let IVR_ACTIVE = 'total';
 async function loadIvrCallerFlowData() {
   const urls = [
     '/api/ivr-caller-flow',
+    './ivr-caller-flow.json',
     './ivr-caller-flow-w49.json',
+    '/ivr-caller-flow.json',
     '/ivr-caller-flow-w49.json',
   ];
   let lastErr = null;
