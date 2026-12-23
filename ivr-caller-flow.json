@@ -1,6 +1,6 @@
 {
-  "week": "2026-W50",
-  "weekDates": "2026-12-07 \u2192 2026-12-13",
+  "week": "2026-W51",
+  "weekDates": "2026-12-14 → 2026-12-20",
   "locations": [
     {
       "id": "total",
@@ -48,405 +48,397 @@
       "id": "claudie",
       "label": "Claudie",
       "kind": "guest",
-      "uniqueBase": 341,
+      "uniqueBase": 355,
       "otRid": 1384252,
       "choices": {
         "opt3_agent": {
-          "n": 178,
-          "pct": 52.2
+          "n": 103,
+          "pct": 29
         },
         "opt1_hostie": {
-          "n": 100,
-          "pct": 29.3
+          "n": 55,
+          "pct": 15.5
         },
         "no_ivr": {
-          "n": 24,
-          "pct": 7.0
+          "n": 173,
+          "pct": 48.7
         },
         "hung_up": {
-          "n": 28,
-          "pct": 8.2
+          "n": 19,
+          "pct": 5.4
         },
         "opt2_hours": {
-          "n": 0,
-          "pct": 0.0
+          "n": 5,
+          "pct": 1.4
         },
         "invalid": {
-          "n": 11,
-          "pct": 3.2
+          "n": 0,
+          "pct": 0
         }
       },
       "opt3": {
         "queueHuman": {
-          "n": 63,
-          "pctAll": 18.5
+          "n": 24,
+          "pctAll": 6.8
         },
         "loopHuman": {
-          "n": 37,
-          "pctAll": 10.9
+          "n": 21,
+          "pctAll": 5.9
         },
         "stayedAi": {
-          "n": 49,
-          "pctAll": 14.4
+          "n": 45,
+          "pctAll": 12.7
         },
         "loopStillAi": {
-          "n": 5,
-          "pctAll": 1.5
+          "n": 2,
+          "pctAll": 0.6
         },
         "loopAbandoned": {
-          "n": 17,
-          "pctAll": 5.0
+          "n": 11,
+          "pctAll": 3.1
         },
         "leftQueue": {
-          "n": 7,
-          "pctAll": 2.1
+          "n": 0,
+          "pctAll": 0
         },
         "bottom": {
           "human": {
-            "n": 100,
-            "pct": 56.2
+            "n": 45,
+            "pct": 43.7
           },
           "ai": {
-            "n": 54,
-            "pct": 30.3
+            "n": 47,
+            "pct": 45.6
           },
           "abandoned": {
-            "n": 24,
-            "pct": 13.5
+            "n": 11,
+            "pct": 10.7
           }
         }
       },
       "opt1": {
         "stopped": {
-          "n": 51,
-          "pctAll": 15.0
+          "n": 33,
+          "pctAll": 9.3
         },
         "loopHuman": {
-          "n": 33,
-          "pctAll": 9.7
+          "n": 15,
+          "pctAll": 4.2
         },
         "loopAbandoned": {
-          "n": 14,
-          "pctAll": 4.1
+          "n": 7,
+          "pctAll": 2
         },
         "loopStillAi": {
-          "n": 2,
-          "pctAll": 0.6
+          "n": 0,
+          "pctAll": 0
         }
       },
       "noIvr": {
-        "abandoned": {
-          "n": 19,
-          "pctAll": 5.6
-        },
         "ai": {
-          "n": 1,
-          "pctAll": 0.3
+          "n": 59,
+          "pctAll": 16.6
+        },
+        "abandoned": {
+          "n": 58,
+          "pctAll": 16.3
         },
         "human": {
-          "n": 4,
-          "pctAll": 1.2
+          "n": 56,
+          "pctAll": 15.8
         }
       },
       "hungUp": {
         "abandoned": {
-          "n": 26,
-          "pctAll": 7.6
-        },
-        "human": {
-          "n": 2,
-          "pctAll": 0.6
+          "n": 19,
+          "pctAll": 5.4
         }
       },
-      "hours": {},
-      "invalid": {
+      "hours": {
         "abandoned": {
-          "n": 3,
-          "pctAll": 0.9
-        },
-        "ai": {
-          "n": 3,
-          "pctAll": 0.9
-        },
-        "human": {
           "n": 5,
-          "pctAll": 1.5
+          "pctAll": 1.4
         }
       },
+      "invalid": {},
       "bottomAll": {
         "human": {
-          "n": 146,
-          "pct": 42.8
+          "n": 118,
+          "pct": 33.2
         },
         "ai": {
-          "n": 109,
-          "pct": 32.0
+          "n": 137,
+          "pct": 38.6
         },
         "abandoned": {
-          "n": 86,
-          "pct": 25.2
+          "n": 100,
+          "pct": 28.2
         }
       },
-      "noHumanCount": 195
+      "noHumanCount": 237
     },
     "mila": {
       "id": "mila",
       "label": "MILA",
       "kind": "guest",
-      "uniqueBase": 1219,
+      "uniqueBase": 1250,
       "otRid": 1054648,
       "choices": {
         "opt3_agent": {
-          "n": 622,
-          "pct": 51.0
+          "n": 356,
+          "pct": 28.5
         },
         "opt1_hostie": {
-          "n": 404,
-          "pct": 33.1
+          "n": 191,
+          "pct": 15.3
         },
         "no_ivr": {
-          "n": 37,
-          "pct": 3.0
+          "n": 633,
+          "pct": 50.6
         },
         "hung_up": {
-          "n": 135,
-          "pct": 11.1
+          "n": 60,
+          "pct": 4.8
         },
         "opt2_hours": {
           "n": 7,
           "pct": 0.6
         },
         "invalid": {
-          "n": 14,
-          "pct": 1.1
+          "n": 3,
+          "pct": 0.2
         }
       },
       "opt3": {
         "queueHuman": {
-          "n": 203,
-          "pctAll": 16.7
+          "n": 85,
+          "pctAll": 6.8
         },
         "loopHuman": {
-          "n": 167,
-          "pctAll": 13.7
+          "n": 76,
+          "pctAll": 6.1
         },
         "stayedAi": {
-          "n": 148,
-          "pctAll": 12.1
+          "n": 106,
+          "pctAll": 8.5
         },
         "loopStillAi": {
-          "n": 9,
-          "pctAll": 0.7
+          "n": 17,
+          "pctAll": 1.4
         },
         "loopAbandoned": {
-          "n": 75,
-          "pctAll": 6.2
+          "n": 50,
+          "pctAll": 4
         },
         "leftQueue": {
-          "n": 20,
-          "pctAll": 1.6
+          "n": 22,
+          "pctAll": 1.8
         },
         "bottom": {
           "human": {
-            "n": 370,
-            "pct": 59.5
+            "n": 161,
+            "pct": 45.2
           },
           "ai": {
-            "n": 157,
-            "pct": 25.2
+            "n": 123,
+            "pct": 34.6
           },
           "abandoned": {
-            "n": 95,
-            "pct": 15.3
+            "n": 72,
+            "pct": 20.2
           }
         }
       },
       "opt1": {
         "stopped": {
-          "n": 146,
-          "pctAll": 12.0
+          "n": 87,
+          "pctAll": 7
         },
         "loopHuman": {
-          "n": 184,
-          "pctAll": 15.1
-        },
-        "loopAbandoned": {
-          "n": 66,
+          "n": 68,
           "pctAll": 5.4
         },
+        "loopAbandoned": {
+          "n": 22,
+          "pctAll": 1.8
+        },
         "loopStillAi": {
-          "n": 8,
-          "pctAll": 0.7
+          "n": 14,
+          "pctAll": 1.1
         }
       },
       "noIvr": {
         "abandoned": {
-          "n": 37,
-          "pctAll": 3.0
+          "n": 140,
+          "pctAll": 11.2
+        },
+        "ai": {
+          "n": 182,
+          "pctAll": 14.6
+        },
+        "human": {
+          "n": 311,
+          "pctAll": 24.9
         }
       },
       "hungUp": {
         "abandoned": {
-          "n": 117,
-          "pctAll": 9.6
-        },
-        "human": {
-          "n": 11,
-          "pctAll": 0.9
+          "n": 58,
+          "pctAll": 4.6
         },
         "ai": {
-          "n": 7,
-          "pctAll": 0.6
+          "n": 2,
+          "pctAll": 0.2
         }
       },
       "hours": {
-        "abandoned": {
-          "n": 6,
-          "pctAll": 0.5
-        },
         "human": {
+          "n": 1,
+          "pctAll": 0.1
+        },
+        "abandoned": {
+          "n": 5,
+          "pctAll": 0.4
+        },
+        "ai": {
           "n": 1,
           "pctAll": 0.1
         }
       },
       "invalid": {
-        "human": {
-          "n": 7,
-          "pctAll": 0.6
-        },
         "ai": {
-          "n": 3,
-          "pctAll": 0.2
+          "n": 1,
+          "pctAll": 0.1
         },
-        "abandoned": {
-          "n": 4,
-          "pctAll": 0.3
+        "human": {
+          "n": 2,
+          "pctAll": 0.2
         }
       },
       "bottomAll": {
         "human": {
-          "n": 584,
-          "pct": 47.9
+          "n": 548,
+          "pct": 43.8
         },
         "ai": {
-          "n": 321,
-          "pct": 26.3
+          "n": 413,
+          "pct": 33
         },
         "abandoned": {
-          "n": 314,
-          "pct": 25.8
+          "n": 289,
+          "pct": 23.1
         }
       },
-      "noHumanCount": 635
+      "noHumanCount": 702
     },
     "casa_neos": {
       "id": "casa_neos",
       "label": "Casa Neos",
       "kind": "guest",
-      "uniqueBase": 675,
+      "uniqueBase": 618,
       "otRid": 1304860,
       "choices": {
         "opt3_agent": {
-          "n": 392,
-          "pct": 58.1
+          "n": 176,
+          "pct": 28.5
         },
         "opt1_hostie": {
-          "n": 196,
-          "pct": 29.0
+          "n": 49,
+          "pct": 7.9
         },
         "no_ivr": {
-          "n": 21,
-          "pct": 3.1
+          "n": 343,
+          "pct": 55.5
         },
         "hung_up": {
-          "n": 51,
-          "pct": 7.6
+          "n": 43,
+          "pct": 7
         },
         "opt2_hours": {
-          "n": 7,
-          "pct": 1.0
+          "n": 4,
+          "pct": 0.6
         },
         "invalid": {
-          "n": 8,
-          "pct": 1.2
+          "n": 3,
+          "pct": 0.5
         }
       },
       "opt3": {
         "queueHuman": {
-          "n": 139,
-          "pctAll": 20.6
+          "n": 49,
+          "pctAll": 7.9
         },
         "loopHuman": {
-          "n": 105,
-          "pctAll": 15.6
+          "n": 48,
+          "pctAll": 7.8
         },
         "stayedAi": {
-          "n": 81,
-          "pctAll": 12.0
+          "n": 52,
+          "pctAll": 8.4
         },
         "loopStillAi": {
-          "n": 7,
-          "pctAll": 1.0
+          "n": 8,
+          "pctAll": 1.3
         },
         "loopAbandoned": {
-          "n": 55,
-          "pctAll": 8.1
+          "n": 12,
+          "pctAll": 1.9
         },
         "leftQueue": {
-          "n": 5,
-          "pctAll": 0.7
+          "n": 7,
+          "pctAll": 1.1
         },
         "bottom": {
           "human": {
-            "n": 244,
-            "pct": 62.2
+            "n": 97,
+            "pct": 55.1
           },
           "ai": {
-            "n": 88,
-            "pct": 22.4
+            "n": 60,
+            "pct": 34.1
           },
           "abandoned": {
-            "n": 60,
-            "pct": 15.3
+            "n": 19,
+            "pct": 10.8
           }
         }
       },
       "opt1": {
         "stopped": {
-          "n": 73,
-          "pctAll": 10.8
+          "n": 20,
+          "pctAll": 3.2
         },
         "loopHuman": {
-          "n": 89,
-          "pctAll": 13.2
+          "n": 19,
+          "pctAll": 3.1
         },
         "loopAbandoned": {
-          "n": 30,
-          "pctAll": 4.4
+          "n": 5,
+          "pctAll": 0.8
         },
         "loopStillAi": {
-          "n": 4,
-          "pctAll": 0.6
+          "n": 5,
+          "pctAll": 0.8
         }
       },
       "noIvr": {
-        "abandoned": {
-          "n": 19,
-          "pctAll": 2.8
-        },
         "ai": {
-          "n": 2,
-          "pctAll": 0.3
+          "n": 115,
+          "pctAll": 18.6
+        },
+        "abandoned": {
+          "n": 107,
+          "pctAll": 17.3
+        },
+        "human": {
+          "n": 121,
+          "pctAll": 19.6
         }
       },
       "hungUp": {
         "abandoned": {
-          "n": 46,
-          "pctAll": 6.8
-        },
-        "ai": {
-          "n": 3,
-          "pctAll": 0.4
+          "n": 41,
+          "pctAll": 6.6
         },
         "human": {
           "n": 2,
@@ -454,752 +446,728 @@
         }
       },
       "hours": {
-        "human": {
-          "n": 1,
-          "pctAll": 0.1
-        },
-        "ai": {
+        "abandoned": {
           "n": 4,
           "pctAll": 0.6
-        },
-        "abandoned": {
-          "n": 2,
-          "pctAll": 0.3
         }
       },
       "invalid": {
-        "ai": {
-          "n": 3,
-          "pctAll": 0.4
-        },
         "human": {
-          "n": 3,
-          "pctAll": 0.4
-        },
-        "abandoned": {
           "n": 2,
           "pctAll": 0.3
+        },
+        "abandoned": {
+          "n": 1,
+          "pctAll": 0.2
         }
       },
       "bottomAll": {
         "human": {
-          "n": 341,
-          "pct": 50.5
+          "n": 246,
+          "pct": 39.8
         },
         "ai": {
-          "n": 176,
-          "pct": 26.1
+          "n": 200,
+          "pct": 32.4
         },
         "abandoned": {
-          "n": 158,
-          "pct": 23.4
+          "n": 172,
+          "pct": 27.8
         }
       },
-      "noHumanCount": 334
+      "noHumanCount": 372
     },
     "ava_cg": {
       "id": "ava_cg",
       "label": "AVA CG",
       "kind": "guest",
-      "uniqueBase": 338,
+      "uniqueBase": 260,
       "otRid": 1443061,
       "choices": {
         "opt3_agent": {
-          "n": 156,
-          "pct": 46.2
+          "n": 62,
+          "pct": 23.8
         },
         "opt1_hostie": {
-          "n": 74,
-          "pct": 21.9
+          "n": 23,
+          "pct": 8.8
         },
         "no_ivr": {
-          "n": 20,
-          "pct": 5.9
+          "n": 122,
+          "pct": 46.9
         },
         "hung_up": {
-          "n": 85,
-          "pct": 25.1
+          "n": 45,
+          "pct": 17.3
         },
         "opt2_hours": {
-          "n": 3,
-          "pct": 0.9
+          "n": 7,
+          "pct": 2.7
         },
         "invalid": {
-          "n": 0,
-          "pct": 0.0
+          "n": 1,
+          "pct": 0.4
         }
       },
       "opt3": {
         "queueHuman": {
-          "n": 44,
-          "pctAll": 13.0
+          "n": 22,
+          "pctAll": 8.5
         },
         "loopHuman": {
-          "n": 34,
-          "pctAll": 10.1
+          "n": 10,
+          "pctAll": 3.8
         },
         "stayedAi": {
-          "n": 53,
-          "pctAll": 15.7
+          "n": 17,
+          "pctAll": 6.5
         },
         "loopStillAi": {
           "n": 4,
-          "pctAll": 1.2
+          "pctAll": 1.5
         },
         "loopAbandoned": {
-          "n": 19,
-          "pctAll": 5.6
+          "n": 8,
+          "pctAll": 3.1
         },
         "leftQueue": {
-          "n": 2,
-          "pctAll": 0.6
+          "n": 1,
+          "pctAll": 0.4
         },
         "bottom": {
           "human": {
-            "n": 78,
-            "pct": 50.0
+            "n": 32,
+            "pct": 51.6
           },
           "ai": {
-            "n": 57,
-            "pct": 36.5
+            "n": 21,
+            "pct": 33.9
           },
           "abandoned": {
-            "n": 21,
-            "pct": 13.5
+            "n": 9,
+            "pct": 14.5
           }
         }
       },
       "opt1": {
         "stopped": {
-          "n": 36,
-          "pctAll": 10.7
+          "n": 16,
+          "pctAll": 6.2
         },
         "loopHuman": {
-          "n": 29,
-          "pctAll": 8.6
+          "n": 6,
+          "pctAll": 2.3
         },
         "loopAbandoned": {
-          "n": 9,
-          "pctAll": 2.7
+          "n": 1,
+          "pctAll": 0.4
         },
         "loopStillAi": {
           "n": 0,
-          "pctAll": 0.0
+          "pctAll": 0
         }
       },
       "noIvr": {
-        "abandoned": {
-          "n": 16,
-          "pctAll": 4.7
-        },
         "human": {
-          "n": 4,
-          "pctAll": 1.2
+          "n": 45,
+          "pctAll": 17.3
+        },
+        "abandoned": {
+          "n": 34,
+          "pctAll": 13.1
+        },
+        "ai": {
+          "n": 43,
+          "pctAll": 16.5
         }
       },
       "hungUp": {
-        "ai": {
-          "n": 3,
-          "pctAll": 0.9
-        },
         "abandoned": {
-          "n": 81,
-          "pctAll": 24.0
-        },
-        "human": {
-          "n": 1,
-          "pctAll": 0.3
+          "n": 45,
+          "pctAll": 17.3
         }
       },
       "hours": {
         "ai": {
           "n": 1,
-          "pctAll": 0.3
+          "pctAll": 0.4
         },
         "abandoned": {
-          "n": 2,
-          "pctAll": 0.6
+          "n": 5,
+          "pctAll": 1.9
+        },
+        "human": {
+          "n": 1,
+          "pctAll": 0.4
         }
       },
-      "invalid": {},
+      "invalid": {
+        "abandoned": {
+          "n": 1,
+          "pctAll": 0.4
+        }
+      },
       "bottomAll": {
         "human": {
-          "n": 113,
-          "pct": 33.4
+          "n": 85,
+          "pct": 32.7
         },
         "ai": {
-          "n": 94,
-          "pct": 27.8
+          "n": 81,
+          "pct": 31.2
         },
         "abandoned": {
-          "n": 131,
-          "pct": 38.8
+          "n": 94,
+          "pct": 36.2
         }
       },
-      "noHumanCount": 225
+      "noHumanCount": 175
     },
     "ava_wp": {
       "id": "ava_wp",
       "label": "AVA WP",
       "kind": "guest",
-      "uniqueBase": 430,
+      "uniqueBase": 543,
       "otRid": 1208074,
       "choices": {
         "opt3_agent": {
-          "n": 243,
-          "pct": 56.5
+          "n": 168,
+          "pct": 30.9
         },
         "opt1_hostie": {
-          "n": 130,
-          "pct": 30.2
+          "n": 73,
+          "pct": 13.4
         },
         "no_ivr": {
-          "n": 13,
-          "pct": 3.0
+          "n": 278,
+          "pct": 51.2
         },
         "hung_up": {
-          "n": 36,
-          "pct": 8.4
-        },
-        "opt2_hours": {
-          "n": 4,
-          "pct": 0.9
-        },
-        "invalid": {
-          "n": 4,
-          "pct": 0.9
-        }
-      },
-      "opt3": {
-        "queueHuman": {
-          "n": 72,
-          "pctAll": 16.7
-        },
-        "loopHuman": {
-          "n": 76,
-          "pctAll": 17.7
-        },
-        "stayedAi": {
-          "n": 67,
-          "pctAll": 15.6
-        },
-        "loopStillAi": {
-          "n": 5,
-          "pctAll": 1.2
-        },
-        "loopAbandoned": {
-          "n": 15,
-          "pctAll": 3.5
-        },
-        "leftQueue": {
-          "n": 8,
-          "pctAll": 1.9
-        },
-        "bottom": {
-          "human": {
-            "n": 148,
-            "pct": 60.9
-          },
-          "ai": {
-            "n": 72,
-            "pct": 29.6
-          },
-          "abandoned": {
-            "n": 23,
-            "pct": 9.5
-          }
-        }
-      },
-      "opt1": {
-        "stopped": {
-          "n": 62,
-          "pctAll": 14.4
-        },
-        "loopHuman": {
-          "n": 51,
-          "pctAll": 11.9
-        },
-        "loopAbandoned": {
-          "n": 15,
-          "pctAll": 3.5
-        },
-        "loopStillAi": {
-          "n": 2,
-          "pctAll": 0.5
-        }
-      },
-      "noIvr": {
-        "abandoned": {
-          "n": 13,
-          "pctAll": 3.0
-        }
-      },
-      "hungUp": {
-        "abandoned": {
-          "n": 29,
-          "pctAll": 6.7
-        },
-        "human": {
-          "n": 4,
-          "pctAll": 0.9
-        },
-        "ai": {
-          "n": 3,
-          "pctAll": 0.7
-        }
-      },
-      "hours": {
-        "abandoned": {
-          "n": 4,
-          "pctAll": 0.9
-        }
-      },
-      "invalid": {
-        "abandoned": {
-          "n": 4,
-          "pctAll": 0.9
-        }
-      },
-      "bottomAll": {
-        "human": {
-          "n": 208,
-          "pct": 48.4
-        },
-        "ai": {
-          "n": 139,
-          "pct": 32.3
-        },
-        "abandoned": {
-          "n": 83,
-          "pct": 19.3
-        }
-      },
-      "noHumanCount": 222
-    },
-    "mila_lounge": {
-      "id": "mila_lounge",
-      "label": "MILA Lounge",
-      "kind": "lounge",
-      "uniqueBase": 53,
-      "otRid": 1054648,
-      "choices": {
-        "reservations": {
-          "n": 28,
-          "pct": 52.8
-        },
-        "timeout_agent": {
-          "n": 17,
-          "pct": 32.1
-        },
-        "hung_up": {
-          "n": 4,
-          "pct": 7.5
-        },
-        "events": {
-          "n": 3,
-          "pct": 5.7
-        },
-        "invalid": {
-          "n": 1,
-          "pct": 1.9
-        }
-      },
-      "byChoiceOutcomes": {
-        "reservations": {
-          "abandoned": 16,
-          "human": 11,
-          "ai": 1
-        },
-        "timeout_agent": {
-          "abandoned": 11,
-          "human": 4,
-          "ai": 2
-        },
-        "hung_up": {
-          "abandoned": 4
-        },
-        "events": {
-          "human": 2,
-          "abandoned": 1
-        },
-        "invalid": {
-          "abandoned": 1
-        }
-      },
-      "bottomAll": {
-        "human": {
-          "n": 17,
-          "pct": 32.1
-        },
-        "ai": {
-          "n": 3,
-          "pct": 5.7
-        },
-        "abandoned": {
-          "n": 33,
-          "pct": 62.3
-        },
-        "other": {
-          "n": 0,
-          "pct": 0.0
-        }
-      },
-      "noHumanCount": 36
-    },
-    "casa_lounge": {
-      "id": "casa_lounge",
-      "label": "Casa Neos Lounge",
-      "kind": "lounge",
-      "uniqueBase": 47,
-      "otRid": 1304860,
-      "choices": {
-        "reservations": {
-          "n": 23,
-          "pct": 48.9
-        },
-        "timeout_agent": {
-          "n": 16,
-          "pct": 34.0
-        },
-        "invalid": {
-          "n": 3,
-          "pct": 6.4
-        },
-        "no_ivr": {
-          "n": 2,
-          "pct": 4.3
-        },
-        "hung_up": {
-          "n": 1,
-          "pct": 2.1
-        },
-        "hours": {
-          "n": 1,
-          "pct": 2.1
-        },
-        "events": {
-          "n": 1,
-          "pct": 2.1
-        }
-      },
-      "byChoiceOutcomes": {
-        "timeout_agent": {
-          "abandoned": 12,
-          "ai": 3,
-          "human": 1
-        },
-        "reservations": {
-          "human": 10,
-          "abandoned": 13
-        },
-        "invalid": {
-          "abandoned": 3
-        },
-        "no_ivr": {
-          "ai": 1,
-          "abandoned": 1
-        },
-        "hung_up": {
-          "abandoned": 1
-        },
-        "hours": {
-          "abandoned": 1
-        },
-        "events": {
-          "human": 1
-        }
-      },
-      "bottomAll": {
-        "human": {
-          "n": 12,
-          "pct": 25.5
-        },
-        "ai": {
-          "n": 4,
-          "pct": 8.5
-        },
-        "abandoned": {
-          "n": 31,
-          "pct": 66.0
-        },
-        "other": {
-          "n": 0,
-          "pct": 0.0
-        }
-      },
-      "noHumanCount": 35
-    },
-    "total": {
-      "id": "total",
-      "label": "Total",
-      "kind": "guest",
-      "uniqueBase": 3003,
-      "otRid": null,
-      "scope": "guest_lines",
-      "choices": {
-        "opt3_agent": {
-          "n": 1591,
-          "pct": 53.0
-        },
-        "opt1_hostie": {
-          "n": 904,
-          "pct": 30.1
-        },
-        "no_ivr": {
-          "n": 115,
-          "pct": 3.8
-        },
-        "hung_up": {
-          "n": 335,
-          "pct": 11.2
-        },
-        "opt2_hours": {
-          "n": 21,
-          "pct": 0.7
-        },
-        "invalid": {
-          "n": 37,
-          "pct": 1.2
-        }
-      },
-      "opt3": {
-        "queueHuman": {
-          "n": 521,
-          "pctAll": 17.3
-        },
-        "loopHuman": {
-          "n": 419,
-          "pctAll": 14.0
-        },
-        "stayedAi": {
-          "n": 398,
-          "pctAll": 13.3
-        },
-        "loopStillAi": {
-          "n": 30,
-          "pctAll": 1.0
-        },
-        "loopAbandoned": {
-          "n": 181,
-          "pctAll": 6.0
-        },
-        "leftQueue": {
-          "n": 42,
-          "pctAll": 1.4
-        },
-        "bottom": {
-          "human": {
-            "n": 940,
-            "pct": 59.1
-          },
-          "ai": {
-            "n": 428,
-            "pct": 26.9
-          },
-          "abandoned": {
-            "n": 223,
-            "pct": 14.0
-          }
-        }
-      },
-      "opt1": {
-        "stopped": {
-          "n": 368,
-          "pctAll": 12.3
-        },
-        "loopHuman": {
-          "n": 386,
-          "pctAll": 12.9
-        },
-        "loopAbandoned": {
-          "n": 134,
-          "pctAll": 4.5
-        },
-        "loopStillAi": {
-          "n": 16,
-          "pctAll": 0.5
-        }
-      },
-      "noIvr": {
-        "abandoned": {
-          "n": 104,
-          "pctAll": 3.5
-        },
-        "ai": {
-          "n": 3,
-          "pctAll": 0.1
-        },
-        "human": {
-          "n": 8,
-          "pctAll": 0.3
-        }
-      },
-      "hungUp": {
-        "abandoned": {
-          "n": 299,
-          "pctAll": 10.0
-        },
-        "human": {
           "n": 20,
+          "pct": 3.7
+        },
+        "opt2_hours": {
+          "n": 3,
+          "pct": 0.6
+        },
+        "invalid": {
+          "n": 1,
+          "pct": 0.2
+        }
+      },
+      "opt3": {
+        "queueHuman": {
+          "n": 35,
+          "pctAll": 6.4
+        },
+        "loopHuman": {
+          "n": 34,
+          "pctAll": 6.3
+        },
+        "stayedAi": {
+          "n": 68,
+          "pctAll": 12.5
+        },
+        "loopStillAi": {
+          "n": 7,
+          "pctAll": 1.3
+        },
+        "loopAbandoned": {
+          "n": 20,
+          "pctAll": 3.7
+        },
+        "leftQueue": {
+          "n": 4,
           "pctAll": 0.7
         },
+        "bottom": {
+          "human": {
+            "n": 69,
+            "pct": 41.1
+          },
+          "ai": {
+            "n": 75,
+            "pct": 44.6
+          },
+          "abandoned": {
+            "n": 24,
+            "pct": 14.3
+          }
+        }
+      },
+      "opt1": {
+        "stopped": {
+          "n": 31,
+          "pctAll": 5.7
+        },
+        "loopHuman": {
+          "n": 28,
+          "pctAll": 5.2
+        },
+        "loopAbandoned": {
+          "n": 9,
+          "pctAll": 1.7
+        },
+        "loopStillAi": {
+          "n": 5,
+          "pctAll": 0.9
+        }
+      },
+      "noIvr": {
+        "abandoned": {
+          "n": 71,
+          "pctAll": 13.1
+        },
         "ai": {
-          "n": 16,
-          "pctAll": 0.5
+          "n": 80,
+          "pctAll": 14.7
+        },
+        "human": {
+          "n": 127,
+          "pctAll": 23.4
+        }
+      },
+      "hungUp": {
+        "abandoned": {
+          "n": 19,
+          "pctAll": 3.5
+        },
+        "ai": {
+          "n": 1,
+          "pctAll": 0.2
         }
       },
       "hours": {
         "abandoned": {
-          "n": 14,
-          "pctAll": 0.5
+          "n": 2,
+          "pctAll": 0.4
         },
         "human": {
-          "n": 2,
-          "pctAll": 0.1
-        },
-        "ai": {
-          "n": 5,
+          "n": 1,
           "pctAll": 0.2
         }
       },
       "invalid": {
         "abandoned": {
-          "n": 13,
-          "pctAll": 0.4
-        },
-        "ai": {
-          "n": 9,
-          "pctAll": 0.3
-        },
-        "human": {
-          "n": 15,
-          "pctAll": 0.5
+          "n": 1,
+          "pctAll": 0.2
         }
       },
       "bottomAll": {
         "human": {
-          "n": 1392,
-          "pct": 46.4
+          "n": 226,
+          "pct": 41.6
         },
         "ai": {
-          "n": 839,
-          "pct": 27.9
+          "n": 192,
+          "pct": 35.4
         },
         "abandoned": {
-          "n": 772,
-          "pct": 25.7
+          "n": 125,
+          "pct": 23
         }
       },
-      "noHumanCount": 1611
+      "noHumanCount": 317
+    },
+    "mila_lounge": {
+      "id": "mila_lounge",
+      "label": "MILA Lounge",
+      "kind": "lounge",
+      "uniqueBase": 59,
+      "otRid": 1054648,
+      "choices": {
+        "reservations": {
+          "n": 27,
+          "pct": 45.8
+        },
+        "no_ivr": {
+          "n": 25,
+          "pct": 42.4
+        },
+        "timeout_agent": {
+          "n": 5,
+          "pct": 8.5
+        },
+        "hung_up": {
+          "n": 1,
+          "pct": 1.7
+        },
+        "events": {
+          "n": 1,
+          "pct": 1.7
+        }
+      },
+      "byChoiceOutcomes": {
+        "no_ivr": {
+          "abandoned": 21,
+          "human": 4
+        },
+        "hung_up": {
+          "abandoned": 1
+        },
+        "reservations": {
+          "abandoned": 19,
+          "human": 8
+        },
+        "events": {
+          "abandoned": 1
+        },
+        "timeout_agent": {
+          "abandoned": 1,
+          "ai": 2,
+          "human": 2
+        }
+      },
+      "bottomAll": {
+        "human": {
+          "n": 14,
+          "pct": 23.7
+        },
+        "ai": {
+          "n": 2,
+          "pct": 3.4
+        },
+        "abandoned": {
+          "n": 43,
+          "pct": 72.9
+        },
+        "other": {
+          "n": 0,
+          "pct": 0
+        }
+      },
+      "noHumanCount": 45
+    },
+    "casa_lounge": {
+      "id": "casa_lounge",
+      "label": "Casa Neos Lounge",
+      "kind": "lounge",
+      "uniqueBase": 23,
+      "otRid": 1304860,
+      "choices": {
+        "no_ivr": {
+          "n": 16,
+          "pct": 69.6
+        },
+        "reservations": {
+          "n": 5,
+          "pct": 21.7
+        },
+        "events": {
+          "n": 2,
+          "pct": 8.7
+        }
+      },
+      "byChoiceOutcomes": {
+        "no_ivr": {
+          "abandoned": 8,
+          "ai": 3,
+          "human": 5
+        },
+        "reservations": {
+          "ai": 3,
+          "human": 1,
+          "abandoned": 1
+        },
+        "events": {
+          "human": 1,
+          "ai": 1
+        }
+      },
+      "bottomAll": {
+        "human": {
+          "n": 7,
+          "pct": 30.4
+        },
+        "ai": {
+          "n": 7,
+          "pct": 30.4
+        },
+        "abandoned": {
+          "n": 9,
+          "pct": 39.1
+        },
+        "other": {
+          "n": 0,
+          "pct": 0
+        }
+      },
+      "noHumanCount": 16
+    },
+    "total": {
+      "id": "total",
+      "label": "Total",
+      "kind": "guest",
+      "uniqueBase": 3026,
+      "otRid": null,
+      "scope": "guest_lines",
+      "choices": {
+        "opt3_agent": {
+          "n": 865,
+          "pct": 28.6
+        },
+        "opt1_hostie": {
+          "n": 391,
+          "pct": 12.9
+        },
+        "no_ivr": {
+          "n": 1549,
+          "pct": 51.2
+        },
+        "hung_up": {
+          "n": 187,
+          "pct": 6.2
+        },
+        "opt2_hours": {
+          "n": 26,
+          "pct": 0.9
+        },
+        "invalid": {
+          "n": 8,
+          "pct": 0.3
+        }
+      },
+      "opt3": {
+        "queueHuman": {
+          "n": 215,
+          "pctAll": 7.1
+        },
+        "loopHuman": {
+          "n": 189,
+          "pctAll": 6.2
+        },
+        "stayedAi": {
+          "n": 288,
+          "pctAll": 9.5
+        },
+        "loopStillAi": {
+          "n": 38,
+          "pctAll": 1.3
+        },
+        "loopAbandoned": {
+          "n": 101,
+          "pctAll": 3.3
+        },
+        "leftQueue": {
+          "n": 34,
+          "pctAll": 1.1
+        },
+        "bottom": {
+          "human": {
+            "n": 404,
+            "pct": 46.7
+          },
+          "ai": {
+            "n": 326,
+            "pct": 37.7
+          },
+          "abandoned": {
+            "n": 135,
+            "pct": 15.6
+          }
+        }
+      },
+      "opt1": {
+        "stopped": {
+          "n": 187,
+          "pctAll": 6.2
+        },
+        "loopHuman": {
+          "n": 136,
+          "pctAll": 4.5
+        },
+        "loopAbandoned": {
+          "n": 44,
+          "pctAll": 1.5
+        },
+        "loopStillAi": {
+          "n": 24,
+          "pctAll": 0.8
+        }
+      },
+      "noIvr": {
+        "ai": {
+          "n": 479,
+          "pctAll": 15.8
+        },
+        "abandoned": {
+          "n": 410,
+          "pctAll": 13.5
+        },
+        "human": {
+          "n": 660,
+          "pctAll": 21.8
+        }
+      },
+      "hungUp": {
+        "abandoned": {
+          "n": 182,
+          "pctAll": 6
+        },
+        "ai": {
+          "n": 3,
+          "pctAll": 0.1
+        },
+        "human": {
+          "n": 2,
+          "pctAll": 0.1
+        }
+      },
+      "hours": {
+        "abandoned": {
+          "n": 21,
+          "pctAll": 0.7
+        },
+        "human": {
+          "n": 3,
+          "pctAll": 0.1
+        },
+        "ai": {
+          "n": 2,
+          "pctAll": 0.1
+        }
+      },
+      "invalid": {
+        "ai": {
+          "n": 1,
+          "pctAll": 0
+        },
+        "human": {
+          "n": 4,
+          "pctAll": 0.1
+        },
+        "abandoned": {
+          "n": 3,
+          "pctAll": 0.1
+        }
+      },
+      "bottomAll": {
+        "human": {
+          "n": 1223,
+          "pct": 40.4
+        },
+        "ai": {
+          "n": 1023,
+          "pct": 33.8
+        },
+        "abandoned": {
+          "n": 780,
+          "pct": 25.8
+        }
+      },
+      "noHumanCount": 1803
     }
   },
   "sameDayOtMatch": {
     "claudie": {
-      "noHumanSessions": 288,
-      "matched": 42,
-      "matchedPct": 14.6,
-      "bySource": {
-        "Your Network": 9,
-        "OT Network": 27,
-        "Walk-in": 6
-      },
-      "otReservationsFetched": 1242,
-      "otNonPhoneWithPhone": 1005,
-      "otPhoneExcluded": 230,
-      "note": "Approximate phone\u00d7created-day join; not causal proof."
-    },
-    "mila": {
-      "noHumanSessions": 1023,
-      "matched": 93,
-      "matchedPct": 9.1,
-      "bySource": {
-        "OT Network": 74,
-        "Walk-in": 11,
-        "Your Network": 8
-      },
-      "otReservationsFetched": 2546,
-      "otNonPhoneWithPhone": 2005,
-      "otPhoneExcluded": 527,
-      "note": "Approximate phone\u00d7created-day join; not causal proof."
-    },
-    "casa_neos": {
-      "noHumanSessions": 675,
-      "matched": 70,
-      "matchedPct": 10.4,
-      "bySource": {
-        "OT Network": 64,
-        "Your Network": 3,
-        "Walk-in": 3
-      },
-      "otReservationsFetched": 2189,
-      "otNonPhoneWithPhone": 1716,
-      "otPhoneExcluded": 429,
-      "note": "Approximate phone\u00d7created-day join; not causal proof."
-    },
-    "ava_cg": {
-      "noHumanSessions": 184,
+      "noHumanSessions": 205,
       "matched": 29,
-      "matchedPct": 15.8,
+      "matchedPct": 14.1,
       "bySource": {
-        "OT Network": 21,
-        "Walk-in": 4,
-        "Your Network": 4
-      },
-      "otReservationsFetched": 732,
-      "otNonPhoneWithPhone": 590,
-      "otPhoneExcluded": 135,
-      "note": "Approximate phone\u00d7created-day join; not causal proof."
-    },
-    "ava_wp": {
-      "noHumanSessions": 250,
-      "matched": 36,
-      "matchedPct": 14.4,
-      "bySource": {
-        "OT Network": 26,
-        "Your Network": 8,
-        "Walk-in": 2
-      },
-      "otReservationsFetched": 1079,
-      "otNonPhoneWithPhone": 902,
-      "otPhoneExcluded": 143,
-      "note": "Approximate phone\u00d7created-day join; not causal proof."
-    },
-    "mila_lounge": {
-      "noHumanSessions": 88,
-      "matched": 7,
-      "matchedPct": 8,
-      "bySource": {
-        "OT Network": 6,
-        "Your Network": 1
-      },
-      "otReservationsFetched": 2546,
-      "otNonPhoneWithPhone": 2005,
-      "otPhoneExcluded": 527,
-      "note": "Approximate phone\u00d7created-day join; not causal proof."
-    },
-    "casa_lounge": {
-      "noHumanSessions": 84,
-      "matched": 9,
-      "matchedPct": 10.7,
-      "bySource": {
-        "OT Network": 8,
+        "OT Network": 22,
+        "Your Network": 6,
         "Walk-in": 1
       },
-      "otReservationsFetched": 2189,
-      "otNonPhoneWithPhone": 1716,
-      "otPhoneExcluded": 429,
-      "note": "Approximate phone\u00d7created-day join; not causal proof."
+      "otReservationsFetched": 912,
+      "otNonPhoneWithPhone": 753,
+      "otPhoneExcluded": 157,
+      "note": "Approximate phone×created-day join; not causal proof."
+    },
+    "mila": {
+      "noHumanSessions": 604,
+      "matched": 74,
+      "matchedPct": 12.3,
+      "bySource": {
+        "OT Network": 54,
+        "Your Network": 15,
+        "Walk-in": 5
+      },
+      "otReservationsFetched": 2579,
+      "otNonPhoneWithPhone": 2106,
+      "otPhoneExcluded": 460,
+      "note": "Approximate phone×created-day join; not causal proof."
+    },
+    "casa_neos": {
+      "noHumanSessions": 329,
+      "matched": 46,
+      "matchedPct": 14,
+      "bySource": {
+        "OT Network": 34,
+        "Walk-in": 3,
+        "Your Network": 9
+      },
+      "otReservationsFetched": 1468,
+      "otNonPhoneWithPhone": 1206,
+      "otPhoneExcluded": 254,
+      "note": "Approximate phone×created-day join; not causal proof."
+    },
+    "ava_cg": {
+      "noHumanSessions": 163,
+      "matched": 17,
+      "matchedPct": 10.4,
+      "bySource": {
+        "Your Network": 4,
+        "OT Network": 12,
+        "Walk-in": 1
+      },
+      "otReservationsFetched": 627,
+      "otNonPhoneWithPhone": 519,
+      "otPhoneExcluded": 107,
+      "note": "Approximate phone×created-day join; not causal proof."
+    },
+    "ava_wp": {
+      "noHumanSessions": 284,
+      "matched": 36,
+      "matchedPct": 12.7,
+      "bySource": {
+        "OT Network": 28,
+        "Your Network": 7,
+        "Walk-in": 1
+      },
+      "otReservationsFetched": 1134,
+      "otNonPhoneWithPhone": 945,
+      "otPhoneExcluded": 161,
+      "note": "Approximate phone×created-day join; not causal proof."
+    },
+    "mila_lounge": {
+      "noHumanSessions": 39,
+      "matched": 5,
+      "matchedPct": 12.8,
+      "bySource": {
+        "Walk-in": 2,
+        "OT Network": 3
+      },
+      "otReservationsFetched": 2579,
+      "otNonPhoneWithPhone": 2106,
+      "otPhoneExcluded": 460,
+      "note": "Approximate phone×created-day join; not causal proof."
+    },
+    "casa_lounge": {
+      "noHumanSessions": 16,
+      "matched": 4,
+      "matchedPct": 25,
+      "bySource": {
+        "OT Network": 3,
+        "Walk-in": 1
+      },
+      "otReservationsFetched": 1468,
+      "otNonPhoneWithPhone": 1206,
+      "otPhoneExcluded": 254,
+      "note": "Approximate phone×created-day join; not causal proof."
     },
     "total": {
-      "noHumanSessions": 2592,
-      "matched": 286,
-      "matchedPct": 11.0,
+      "noHumanSessions": 1640,
+      "matched": 211,
+      "matchedPct": 12.9,
       "bySource": {
-        "Your Network": 33,
-        "OT Network": 226,
-        "Walk-in": 27
+        "OT Network": 156,
+        "Your Network": 41,
+        "Walk-in": 14
       },
-      "note": "Sum of location matches \u00b7 same phone \u00d7 created day \u00b7 excl. Phone / Phone AI."
+      "otReservationsFetched": 6720,
+      "otNonPhoneWithPhone": 0,
+      "otPhoneExcluded": 0,
+      "note": "Sum of location matches · same phone × created day · excl. Phone / Phone AI."
     }
   }
 }
