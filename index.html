@@ -758,7 +758,7 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
 //  STATE
 // ═══════════════════════════════════════════════════════════════
 /** Bump when Overview/PDF UI changes so you can confirm you're on the new build. */
-const DASHBOARD_UI_VERSION = '2026.12.23-w51b';
+const DASHBOARD_UI_VERSION = '2026.12.24-w51c';
 const DASHBOARD_UI_LABEL = 'Through W51 · Studio IVR W51';
 let OVERVIEW_PDF_THEME = localStorage.getItem('rdgOverviewPdfTheme') === 'light' ? 'light' : 'dark';
 
@@ -2438,7 +2438,7 @@ function renderOverview() {
     </div>
   </div>
   <div id="overview-pdf-root">
-    <div class="section-head" style="margin-top:0;display:none" id="overview-pdf-title">RDG AI Impact · IVR Caller Flow · W${D?.cutoff ?? 49}</div>
+    <div class="section-head" style="margin-top:0;display:none" id="overview-pdf-title">RDG AI Impact · IVR Caller Flow · W${selectedOverviewWeek()}</div>
     <div id="ivr-overview-mount"><div class="loading">Loading IVR caller flow…</div></div>
   </div>`;
   paintUiVersion();
@@ -8074,39 +8074,51 @@ function showTab(name) {
 //  IVR CALLER FLOW
 // ═══════════════════════════════════════════════════════════════
 let IVR_DATA = null;
+const IVR_DATA_BY_WEEK = {};
 let IVR_ACTIVE = 'total';
 
-async function loadIvrCallerFlowData() {
-  const urls = [
-    '/api/ivr-caller-flow',
-    './ivr-caller-flow.json',
-    './ivr-caller-flow-w49.json',
-    '/ivr-caller-flow.json',
-    '/ivr-caller-flow-w49.json',
-  ];
-  let lastErr = null;
+function selectedOverviewWeek() {
+  return (typeof F !== 'undefined' && F?.wkTo) ? Number(F.wkTo) : (D?.cutoff || 49);
+}
+
+async function loadIvrCallerFlowData(week) {
+  const w = Number(week) || selectedOverviewWeek();
+  if (IVR_DATA_BY_WEEK[w]) return IVR_DATA_BY_WEEK[w];
+  const ww = String(w).padStart(2, '0');
+  const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+  const urls = isLocal
+    ? [`/api/ivr-caller-flow?week=${w}`, `./ivr-caller-flow-w${ww}.json`]
+    : [`./ivr-caller-flow-w${ww}.json`, `/ivr-caller-flow-w${ww}.json`];
   for (const url of urls) {
     try {
       const r = await fetch(url, { cache: 'no-store' });
-      if (!r.ok) { lastErr = new Error(`${url} → HTTP ${r.status}`); continue; }
-      return await r.json();
-    } catch (e) {
-      lastErr = e;
-    }
+      if (!r.ok) continue;
+      const json = await r.json();
+      const gotW = String(json?.week || '').toUpperCase();
+      if (json?.byLocation && (!gotW || gotW.endsWith(`W${ww}`))) {
+        IVR_DATA_BY_WEEK[w] = json;
+        return json;
+      }
+    } catch (_) {}
   }
-  throw lastErr || new Error('IVR data unavailable');
+  const missing = { missing: true, week: `2026-W${ww}`, weekNum: w };
+  IVR_DATA_BY_WEEK[w] = missing;
+  return missing;
 }
 
 async function renderIvrCallerFlow() {
   const el = document.getElementById('ivr-overview-mount') || document.getElementById('page-overview');
   if (!el) return;
+  const reqWeek = selectedOverviewWeek();
   try {
-    if (!IVR_DATA) {
-      const mount = document.getElementById('ivr-overview-mount') || el;
-      mount.innerHTML = `<div class="loading">Loading IVR caller flow…</div>`;
-      IVR_DATA = await loadIvrCallerFlowData();
-    }
     const mount = document.getElementById('ivr-overview-mount') || el;
+    if (!IVR_DATA_BY_WEEK[reqWeek]) {
+      mount.innerHTML = `<div class="loading">Loading IVR caller flow for W${reqWeek}…</div>`;
+    }
+    const data = await loadIvrCallerFlowData(reqWeek);
+    // Ignore stale response if user switched weeks while loading
+    if (selectedOverviewWeek() !== reqWeek) return;
+    IVR_DATA = data;
     paintIvrPage(mount);
   } catch (e) {
     const mount = document.getElementById('ivr-overview-mount') || el;
@@ -8374,7 +8386,7 @@ function buildIvrVsTableForRange(range) {
 }
 
 function ivrPeriodRanges() {
-  const week = D?.cutoff ?? 49;
+  const week = selectedOverviewWeek();
   const mtdFrom = fiscalPtdFrom(week);
   const mtdInfo = fiscalPeriodForWeek(week);
   return {
@@ -8416,6 +8428,21 @@ function buildIvrWeekMtdBlockHtml() {
 
 function paintIvrPage(el) {
   const DATA = IVR_DATA;
+  const selW = selectedOverviewWeek();
+  if (DATA?.missing) {
+    el.innerHTML = `
+      <div class="ivr-section" style="margin-top:0">
+        <div class="ivr-box" style="padding:16px">
+          <b>Studio IVR path tree is not available for W${selW}.</b>
+          <p class="ivr-sub" style="margin:6px 0 10px">Studio IVR trees are built for <b>W49, W50, W51</b>. Last week + MTD tables below still reflect <b>W${selW}</b>.</p>
+          <div class="loc-tabs no-print">
+            ${[51, 50, 49].map(w => `<button type="button" class="loc-tab" onclick="const s=document.getElementById('f-week');if(s){s.value='${w}';applyFilters();}">View W${w}</button>`).join('')}
+          </div>
+        </div>
+      </div>
+      ${buildIvrWeekMtdBlockHtml()}`;
+    return;
+  }
   if (!DATA?.byLocation) {
     el.innerHTML = `<div class="error">No IVR data</div>`;
     return;
@@ -8428,15 +8455,7 @@ function paintIvrPage(el) {
   const body = !L ? '<p class="muted">No data</p>' : (L.kind === 'lounge' ? ivrRenderLounge(L, match) : ivrRenderGuest(L, match));
   const noIvrN = L?.choices?.no_ivr?.n || 0;
   const T = L?.uniqueBase || 0;
-  const ivrWeekNote = (() => {
-    const m = String(DATA.week || '').match(/W(\d+)/i);
-    const ivrW = m ? Number(m[1]) : null;
-    const cut = D?.cutoff;
-    if (ivrW && cut && ivrW !== cut) {
-      return `<br><b>IVR path tree = W${ivrW}</b> (latest Studio export) · Week/MTD tables = through <b>W${cut}</b>`;
-    }
-    return '';
-  })();
+  const ivrWeekNote = '';
   el.innerHTML = `
     <p class="ivr-sub">Unique BH callers · ${escHtml(DATA.weekDates || DATA.week || '')} · all % of location total${ivrWeekNote}<br>
     Volume = TalkDesk unique BH · Paths = Studio join · Unjoined sessions → No guest IVR${T ? ` (${noIvrN} / ${T} = ${ivrPct(noIvrN, T)}%)` : ''}</p>
