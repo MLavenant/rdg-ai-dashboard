@@ -758,8 +758,8 @@ code.cmd{font-size:11px;background:var(--surface2);padding:2px 6px;border-radius
 //  STATE
 // ═══════════════════════════════════════════════════════════════
 /** Bump when Overview/PDF UI changes so you can confirm you're on the new build. */
-const DASHBOARD_UI_VERSION = '2026.12.24-w51c';
-const DASHBOARD_UI_LABEL = 'Through W51 · Studio IVR W51';
+const DASHBOARD_UI_VERSION = '2026.12.28-w52';
+const DASHBOARD_UI_LABEL = 'Through W52 · Studio IVR W52';
 let OVERVIEW_PDF_THEME = localStorage.getItem('rdgOverviewPdfTheme') === 'light' ? 'light' : 'dark';
 
 function paintUiVersion() {
@@ -8434,9 +8434,9 @@ function paintIvrPage(el) {
       <div class="ivr-section" style="margin-top:0">
         <div class="ivr-box" style="padding:16px">
           <b>Studio IVR path tree is not available for W${selW}.</b>
-          <p class="ivr-sub" style="margin:6px 0 10px">Studio IVR trees are built for <b>W49, W50, W51</b>. Last week + MTD tables below still reflect <b>W${selW}</b>.</p>
+          <p class="ivr-sub" style="margin:6px 0 10px">Studio IVR trees are built for <b>W49–W52</b>. Last week + MTD tables below still reflect <b>W${selW}</b>.</p>
           <div class="loc-tabs no-print">
-            ${[51, 50, 49].map(w => `<button type="button" class="loc-tab" onclick="const s=document.getElementById('f-week');if(s){s.value='${w}';applyFilters();}">View W${w}</button>`).join('')}
+            ${[52, 51, 50, 49].map(w => `<button type="button" class="loc-tab" onclick="const s=document.getElementById('f-week');if(s){s.value='${w}';applyFilters();}">View W${w}</button>`).join('')}
           </div>
         </div>
       </div>
